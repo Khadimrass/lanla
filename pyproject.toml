@@ -1,0 +1,23 @@
+[project]
+name = "lanla"
+version = "0.1.0"
+description = "Reconnaître un plat africain sur une photo"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2", "pillow>=11"]
+
+[project.optional-dependencies]
+modele = ["torch>=2.5", "torchvision>=0.20", "timm>=1.0.12", "scikit-learn>=1.5", "onnx>=1.17", "onnxscript", "onnxruntime>=1.20"]
+dev = ["pytest>=8", "ruff>=0.8", "scikit-learn>=1.5"]
+
+[tool.setuptools]
+packages = ["lanla"]
+
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501", "SIM115"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
