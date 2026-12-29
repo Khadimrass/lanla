@@ -20,6 +20,7 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
+from lanla.partage import photographe
 from lanla.sources import AUTRES, HORS_SUJET, PLATS
 
 BRUT = Path(__file__).parent.parent / "brut"
@@ -29,15 +30,15 @@ LARGEUR, MAXI, MAXI_AUTRES = 500, 260, 14
 CHAMPS = ["fichier", "plat", "titre", "auteur", "compte", "licence", "lien_licence", "page", "largeur", "hauteur", "empreinte"]
 
 
-def lire(url: str, essais: int = 6) -> bytes:
+def lire(url: str, essais: int = 6, patience: float = 60) -> bytes:
     for i in range(essais):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=patience) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or i == essais - 1:
                 raise
-            time.sleep(min(120, float(e.headers.get("Retry-After") or 5 * 2**i)))
+            time.sleep(min(patience, float(e.headers.get("Retry-After") or 5 * 2**i)))
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if i == essais - 1:
                 raise
@@ -55,15 +56,19 @@ def texte(meta: dict, cle: str) -> str:
 
 def images(**q) -> dict[str, dict]:
     """Les photos d'une catégorie ou d'une recherche, avec leurs métadonnées."""
-    j = api(
-        prop="imageinfo",
-        iiprop="url|user|mime|size|extmetadata",
-        iiurlwidth=LARGEUR,
-        iiextmetadatafilter="Artist|LicenseShortName|LicenseUrl",
-        **q,
-    )
+    q |= {"prop": "imageinfo", "iiprop": "url|user|mime|size|extmetadata", "iiurlwidth": LARGEUR}
+    q["iiextmetadatafilter"] = "Artist|LicenseShortName|LicenseUrl"
+    pages: dict[str, dict] = {}
+    suite: dict = {}
+    while True:  # les métadonnées arrivent par paquets de 50 photos
+        j = api(**q, **suite)
+        for cle, p in j.get("query", {}).get("pages", {}).items():
+            pages[cle] = pages.get(cle, {}) | p
+        suite = j.get("continue", {})
+        if "iistart" not in suite and "iicontinue" not in suite:
+            break
     trouvees = {}
-    for p in j.get("query", {}).get("pages", {}).values():
+    for p in pages.values():
         i = (p.get("imageinfo") or [{}])[0]
         if i.get("mime") not in ("image/jpeg", "image/png", "image/webp") or min(i.get("width", 0), i.get("height", 0)) < 280:
             continue
@@ -102,7 +107,7 @@ def enregistrer(plat: str, liste: list[dict], maxi: int, vues: set[str]) -> list
         if len(lignes) >= maxi:
             break
         try:
-            im = ImageOps.exif_transpose(Image.open(io.BytesIO(lire(x["url"])))).convert("RGB")
+            im = ImageOps.exif_transpose(Image.open(io.BytesIO(lire(x["url"], essais=3, patience=20)))).convert("RGB")
         except Exception as e:  # une photo abîmée ou retirée ne doit pas arrêter les autres
             print("  passée :", x["titre"][:60], type(e).__name__, flush=True)
             continue
@@ -137,7 +142,7 @@ def main() -> None:
         gardees = enregistrer(plat, list(trouvees.values()), MAXI, vues)
         lignes += gardees
         print(
-            f"{plat:14} {n:4} dans les catégories, {len(trouvees):4} avec la recherche, {len(gardees):4} gardées, {len({x['compte'] for x in gardees}):3} auteurs",
+            f"{plat:14} {n:4} dans les catégories, {len(trouvees):4} avec la recherche, {len(gardees):4} gardées, {len({photographe(x) for x in gardees}):3} auteurs",
             flush=True,
         )
     if not choix:
