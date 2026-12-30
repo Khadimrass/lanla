@@ -9,6 +9,8 @@ BRUT = RACINE / "brut"
 ECARTEES = Path(__file__).parent / "ecartees.csv"
 # En dessous, on ne peut ni apprendre le plat ni le tester honnêtement
 MINIMUM_PHOTOS, MINIMUM_AUTEURS = 13, 8
+# Trop peu de photos, et trop semblables à d'autres beignets : le modèle n'en reconnaissait qu'un sur quatre en validation croisée
+RETIRES = {"mandazi", "vetkoek"}
 # Vingt vues du même plateau n'apprennent rien de plus que six
 PAR_AUTEUR = 6
 
@@ -32,5 +34,6 @@ def retenues() -> list[dict]:
             lignes.append(x)
     photos = Counter(x["plat"] for x in lignes)
     auteurs = Counter(plat for plat, _ in vues)
-    bons = {p for p in photos if p.startswith("autre") or (photos[p] >= MINIMUM_PHOTOS and auteurs[p] >= MINIMUM_AUTEURS)}
+    assez = {p for p in photos if photos[p] >= MINIMUM_PHOTOS and auteurs[p] >= MINIMUM_AUTEURS}
+    bons = (assez | {p for p in photos if p.startswith("autre")}) - RETIRES
     return [{**x, "genre": x["plat"], "plat": "autre" if x["plat"].startswith("autre") else x["plat"]} for x in lignes if x["plat"] in bons]

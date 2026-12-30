@@ -1,8 +1,11 @@
 """Apprend les plats à un réseau déjà entraîné, puis mesure ce qu'il vaut.
 
-    python -m lanla.entrainer <réseau de départ> [époques]
+    python -m lanla.entrainer <réseau de départ> [époques] [professeur]
 
-écrit brut/modele/lanla.onnx (en précision entière), brut/modele/lanla-32.onnx et brut/modele/rapport.json.
+écrit brut/modele/lanla-8.onnx (allégé, pour le site), brut/modele/lanla-32.onnx et brut/modele/rapport.json.
+
+Le professeur est un réseau bien plus gros, trop lourd pour un téléphone. Le petit regarde les mêmes images que lui et apprend à
+donner les mêmes réponses, hésitations comprises : « plutôt un jollof, mais ça pourrait être un waakye » en dit plus que « jollof ».
 
 Trois tas de photos, séparés par photographe (voir partage.py) : on apprend sur le premier, on règle sur le deuxième,
 et le troisième ne sert qu'une fois, à la fin, pour donner le score.
@@ -26,6 +29,7 @@ from timm.utils import ModelEmaV3
 from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
 from torchvision import transforms as T
 
+from lanla.compresser import compresser
 from lanla.modele import Export, Lanla
 from lanla.partage import partager
 from lanla.photos import BRUT, retenues
@@ -87,10 +91,45 @@ def regler_temperature(n: np.ndarray, y: np.ndarray) -> float:
     return float(min(np.linspace(0.2, 3, 113), key=lambda t: perte(n, y, t)))
 
 
-def apprendre(base: str, epoques: int, lignes: list[dict], classes: list[str]) -> torch.nn.Module:
+class Professeur:
+    """Un gros réseau figé, avec une petite tête apprise sur le tas d'entraînement seulement."""
+
+    def __init__(self, nom: str, lignes: list[dict], classes: list[str], config: dict):
+        from sklearn.linear_model import LogisticRegression
+
+        self.reseau = timm.create_model(nom, pretrained=True, num_classes=0).eval()
+        sien = timm.data.resolve_model_data_config(self.reseau)
+        # Les images arrivent préparées pour l'élève : on défait sa normalisation, puis on applique celle du professeur
+        m, e, m2, e2 = (torch.tensor(c[k]).view(3, 1, 1) for c in (config, sien) for k in ("mean", "std"))
+        self.pente, self.pied = e / e2, (m - m2) / e2
+        x, y = [], []
+        for images, vrais in DataLoader(Photos(lignes, classes, config, False), batch_size=32, num_workers=3):
+            x.append(self.voir(images).numpy())
+            y.append(vrais.numpy())
+        x, y = np.concatenate(x), np.concatenate(y)
+        self.moy, self.ec = torch.tensor(x.mean(0)), torch.tensor(x.std(0) + 1e-6)
+        tete = LogisticRegression(C=0.01, max_iter=600, class_weight="balanced").fit((x - self.moy.numpy()) / self.ec.numpy(), y)
+        self.poids, self.biais = torch.tensor(tete.coef_, dtype=torch.float32), torch.tensor(tete.intercept_, dtype=torch.float32)
+
+    @torch.inference_mode()
+    def voir(self, x: torch.Tensor) -> torch.Tensor:
+        return self.reseau(x * self.pente + self.pied)
+
+    def avis(self, x: torch.Tensor) -> torch.Tensor:
+        return torch.nn.functional.linear((self.voir(x) - self.moy) / self.ec, self.poids, self.biais).clone()
+
+
+def apprendre(base: str, epoques: int, lignes: list[dict], classes: list[str], nom_professeur: str = "") -> torch.nn.Module:
     tas = {t: [x for x in lignes if x["tas"] == t] for t in ("entrainement", "reglage")}
     modele = Lanla(base, len(classes), TAILLE)
     config = modele.config
+    professeur = Professeur(nom_professeur, tas["entrainement"], classes, config) if nom_professeur else None
+    if professeur:
+        juste = [
+            (professeur.avis(x).argmax(1) == y).float()
+            for x, y in DataLoader(Photos(tas["reglage"], classes, config, False), batch_size=32)
+        ]
+        print(f"le professeur a juste sur {torch.cat(juste).mean():.1%} du tas de réglage", flush=True)
     n = Counter(x["plat"] for x in tas["entrainement"])
     # Les plats rares passent plus souvent, sans aller jusqu'à l'égalité : revoir vingt fois la même photo n'apprend rien
     poids = [n[x["plat"]] ** -0.6 for x in tas["entrainement"]]
@@ -122,7 +161,12 @@ def apprendre(base: str, epoques: int, lignes: list[dict], classes: list[str]) -
             for i, (g, lr) in enumerate(zip(opt.param_groups, departs, strict=True)):
                 g["lr"] = lr * f * (1 if i == len(departs) - 1 else chauffe**2)
             x, y = melange(x, y)
-            p = critere(modele(x), y)
+            notes = modele(x)
+            p = critere(notes, y)
+            if professeur:
+                t = 1.5
+                modeles = torch.softmax(professeur.avis(x) / t, 1)
+                p = 0.25 * p + 0.75 * t * t * torch.nn.functional.kl_div(torch.log_softmax(notes / t, 1), modeles, reduction="batchmean")
             opt.zero_grad()
             p.backward()
             torch.nn.utils.clip_grad_norm_(modele.parameters(), 1.0)
@@ -143,10 +187,7 @@ def apprendre(base: str, epoques: int, lignes: list[dict], classes: list[str]) -
 
 
 def exporter(modele: Lanla) -> None:
-    from onnxruntime.quantization import QuantType, quantize_dynamic
-    from onnxruntime.quantization.shape_inference import quant_pre_process
-
-    grand, moyen, petit = SORTIE / "lanla-32.onnx", SORTIE / "lanla-pre.onnx", SORTIE / "lanla-8.onnx"
+    grand, petit = SORTIE / "lanla-32.onnx", SORTIE / "lanla-8.onnx"
     torch.onnx.export(
         Export(modele),
         (torch.zeros(1, 3, TAILLE, TAILLE),),
@@ -156,9 +197,7 @@ def exporter(modele: Lanla) -> None:
         opset_version=17,
         dynamo=False,
     )
-    quant_pre_process(str(grand), str(moyen), skip_symbolic_shape=True)
-    quantize_dynamic(str(moyen), str(petit), weight_type=QuantType.QInt8, op_types_to_quantize=["MatMul", "Gemm"], per_channel=True)
-    moyen.unlink()
+    compresser(grand, petit)
 
 
 def verifier(fichier, lignes, classes, config, biais) -> np.ndarray:
@@ -179,7 +218,7 @@ def main() -> None:
     lignes = [{**x, "tas": ou[x["fichier"]]} for x in lignes]
     classes = sorted({x["plat"] for x in lignes} - {"autre"}) + ["autre"]
     print(len(classes), "classes,", Counter(x["tas"] for x in lignes), flush=True)
-    modele = apprendre(base, epoques, lignes, classes)
+    modele = apprendre(base, epoques, lignes, classes, sys.argv[3] if len(sys.argv) > 3 else "")
     torch.save({"base": base, "classes": classes, "poids": modele.state_dict()}, SORTIE / "lanla.pt")
     exporter(modele)
     biais = modele.tete.bias.detach().numpy()
