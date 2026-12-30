@@ -22,6 +22,10 @@ jobs:
           python-version: "3.12"
       - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -e . timm
+      - name: Reprendre les photos déjà téléchargées
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: mkdir -p brut && cd brut && (gh release download photos -p photos.zip && unzip -q photos.zip && rm photos.zip || true)
       - run: python outils/photos.py
       - name: Publier les photos, avec leurs auteurs et leurs licences
         env:

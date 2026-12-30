@@ -2,6 +2,8 @@
 
     python outils/photos.py         écrit brut/photos/<plat>/<numéro>.jpg et brut/photos.csv
 
+Si brut/photos.csv existe déjà, on ne télécharge que ce qui manque.
+
 Une seule requête à la fois, et on attend quand le serveur le demande : c'est la règle de l'interface de Wikimedia.
 """
 
@@ -128,7 +130,11 @@ def enregistrer(plat: str, liste: list[dict], maxi: int, vues: set[str]) -> list
 def main() -> None:
     choix = sys.argv[1:]
     lignes: list[dict] = []
-    vues: set[str] = set()
+    if (BRUT / "photos.csv").exists():
+        with open(BRUT / "photos.csv", encoding="utf-8", newline="") as f:
+            lignes = list(csv.DictReader(f))
+    vues = {x["empreinte"] for x in lignes}
+    connues = {x["titre"] for x in lignes}
     for plat, (categories, recherche) in PLATS.items():
         if choix and plat not in choix:
             continue
@@ -138,14 +144,15 @@ def main() -> None:
         n = len(trouvees)
         for morceau in recherche.split(" OR "):  # la recherche de Commons ne combine pas bien intitle et OR
             if len(trouvees) < MAXI:
-                trouvees |= images(generator="search", gsrnamespace=6, gsrlimit=100, gsrsearch=morceau)
-        gardees = enregistrer(plat, list(trouvees.values()), MAXI, vues)
+                trouvees |= images(generator="search", gsrnamespace=6, gsrlimit=80, gsrsearch=f"filetype:bitmap {morceau}")
+        nouvelles = [x for x in trouvees.values() if x["titre"] not in connues]
+        gardees = enregistrer(plat, nouvelles, MAXI, vues)
         lignes += gardees
         print(
-            f"{plat:14} {n:4} dans les catégories, {len(trouvees):4} avec la recherche, {len(gardees):4} gardées, {len({photographe(x) for x in gardees}):3} auteurs",
+            f"{plat:14} {n:4} dans les catégories, {len(trouvees):4} avec la recherche, {len(gardees):4} nouvelles, {len({photographe(x) for x in gardees}):3} auteurs",
             flush=True,
         )
-    if not choix:
+    if not choix and not any(x["plat"].startswith("autre") for x in lignes):
         for genre, categories in AUTRES.items():
             for c in categories:
                 try:
