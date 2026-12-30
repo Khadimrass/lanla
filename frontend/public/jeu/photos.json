@@ -1,17 +1,10 @@
 [
  {
-  "fichier": "0f6535fd19.webp",
+  "fichier": "1978a012cf.webp",
   "plat": "thieboudienne",
-  "auteur": "Alweaver2",
+  "auteur": "Falaka76",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ceebu_jen,_Senegalese_cuisine.JPG"
- },
- {
-  "fichier": "c4dbc1e9ac.webp",
-  "plat": "thieboudienne",
-  "auteur": "Kalsoum17",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Les_restants_du_thi%C3%A9bou_dieune_2.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Repas_de_midi.jpg"
  },
  {
   "fichier": "7d11712dc5.webp",
@@ -21,18 +14,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Tchep,_rice_of_ivory_Cost,.jpg"
  },
  {
-  "fichier": "aad6be8f3b.webp",
+  "fichier": "ac1432c572.webp",
   "plat": "thieboudienne",
-  "auteur": "Khadim pmp",
+  "auteur": "Soxna Diarra",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Thiebou_diene.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Thiebou_yap_khew.jpg"
  },
  {
-  "fichier": "2d7c68307e.webp",
-  "plat": "yassa",
-  "auteur": "Cheikh cherif",
+  "fichier": "dfa8459a8c.webp",
+  "plat": "thieboudienne",
+  "auteur": "Dormeroom1",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Plat_de_yassa.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Thieboudienne_Mauritanienne.jpg",
+  "essai": true
  },
  {
   "fichier": "57b6b4e4d9.webp",
@@ -42,11 +36,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Yassa_Dj%D1%91n_02.jpg"
  },
  {
-  "fichier": "dc786eedac.webp",
+  "fichier": "0bd447e147.webp",
   "plat": "yassa",
-  "auteur": "Khadim pmp",
+  "auteur": "Banane ivoirienne",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Yassa_poisson.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Poulet_Yassa_A_la_Banane_Ivoirienne_Restaurant_Africain.JPG"
+ },
+ {
+  "fichier": "75634c35b6.webp",
+  "plat": "yassa",
+  "auteur": "T.K. Naliaka",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poulet_Yassa_Chicken_rice_with_onion_sauce.jpg"
  },
  {
   "fichier": "c085680e55.webp",
@@ -70,39 +71,39 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mafe_SN.JPG"
  },
  {
-  "fichier": "b170ca496f.webp",
+  "fichier": "9411b81dc1.webp",
   "plat": "mafe",
-  "auteur": "Marshiayers",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Mafe.malien.jpg"
+  "auteur": "FloGalsen",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maf%C3%A9_au_poulet_pan%C3%A9.jpg"
  },
  {
-  "fichier": "9811076868.webp",
+  "fichier": "2e596059b6.webp",
   "plat": "mafe",
-  "auteur": "Saliou Niang",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Plat_s%C3%A9n%C3%A9galais_maf%C3%A9.jpg"
+  "auteur": "Khady K1",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maf%C3%A9_plat_s%C3%A9n%C3%A9galais.png"
  },
  {
-  "fichier": "2c6f4cb5d0.webp",
+  "fichier": "1badeb4faa.webp",
   "plat": "jollof",
-  "auteur": "Bint awwal",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_lady_eating.jpg"
+  "auteur": "Ei'eke",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Nigeria_Jollof_Rice_with_chicken.jpg"
  },
  {
-  "fichier": "ade4b82d68.webp",
+  "fichier": "b46d97ddd7.webp",
   "plat": "jollof",
-  "auteur": "Isaacsam007",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_jollof_and_chicken.jpg"
+  "auteur": "Chainwit.",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:AK_349_-_Grilled_Peri_Chicken_with_Jollof_Rice_by_AirAsia%27s_Santan_02.jpg"
  },
  {
-  "fichier": "d6b9fac631.webp",
+  "fichier": "2e01398393.webp",
   "plat": "jollof",
-  "auteur": "Tesleemah",
+  "auteur": "Odudupapara",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cooked_Jollof_rice.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Combination_of_Tea_and_Rice.jpg"
  },
  {
   "fichier": "d0b1d4a70f.webp",
@@ -119,14 +120,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_Wakye_with_spaghetti,_fish,_plantain_and_egg_purchased_from_Alhaji%27s_Wife_in_Accra,_Ghana.jpg"
  },
  {
-  "fichier": "d598ca7cca.webp",
-  "plat": "waakye",
-  "auteur": "Hiroo Yamagata",
-  "licence": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Wache_(Waakye)_cuisine_food.jpg",
-  "essai": true
- },
- {
   "fichier": "9f4afad7c2.webp",
   "plat": "waakye",
   "auteur": "EnochKings",
@@ -134,67 +127,81 @@
   "page": "https://commons.wikimedia.org/wiki/File:LOCAL_FOOD_CALLED_WAAKYE_IN_GHANA.jpg"
  },
  {
-  "fichier": "1a4e963a10.webp",
+  "fichier": "741abc86ca.webp",
   "plat": "waakye",
-  "auteur": "Ruby Kodie",
+  "auteur": "Maame1Yaa",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Waakye_001.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Waakye_with_kelewele,_spaghetti,_salad,_stew_and_shito.jpg"
  },
  {
-  "fichier": "2a50bae98c.webp",
+  "fichier": "c93938d64b.webp",
+  "plat": "waakye",
+  "auteur": "Quami43",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Cuisine_06_-_Waakye.jpg"
+ },
+ {
+  "fichier": "3505c8eac9.webp",
   "plat": "fufu",
-  "auteur": "LE MOSAR DE L'ECONOMIE",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bouillon_de_girel_et_safous_au_foufou2).jpg"
+  "auteur": "Sasu photography",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:@SASUPHOTOGRAPGHY_173_32.jpg"
  },
  {
-  "fichier": "a808fbe7bd.webp",
+  "fichier": "d72fd0c122.webp",
   "plat": "fufu",
-  "auteur": "Bako289",
+  "auteur": "Otwemakenzy",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Foufou_d%27igname.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Asante_fufu.jpg"
  },
  {
-  "fichier": "1ae8f74949.webp",
+  "fichier": "9fda07ecaa.webp",
   "plat": "fufu",
-  "auteur": "Régis Bamba",
+  "auteur": "Angéla Bérénice GOUNOUMOUNDJOU",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Foufou_sauce_graine.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Fufu_de_gozo.jpg"
  },
  {
-  "fichier": "2dfb3a1bce.webp",
+  "fichier": "1debd99caa.webp",
   "plat": "fufu",
-  "auteur": "SebEsteban",
+  "auteur": "T.K. Naliaka",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fufu_(Lom%C3%A9,_Togo).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Mfumbwa_-_sauce_with_fufu.jpg"
  },
  {
-  "fichier": "77df59ac2d.webp",
+  "fichier": "0763a51d39.webp",
   "plat": "egusi",
-  "auteur": "Iwuala Lucy",
+  "auteur": "Phazipotash",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Egusi_Soup_garnished_with_kpomo.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Eba_and_Egusi_soup.JPG"
  },
  {
-  "fichier": "1c6965290a.webp",
+  "fichier": "99ace02d30.webp",
   "plat": "egusi",
-  "auteur": "Tesleemah",
+  "auteur": "Drkevwe",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Egusi_soup_in_a_plate.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Egusi_and_bitter_leaf_soup..jpg"
  },
  {
-  "fichier": "f22a9ec03f.webp",
+  "fichier": "6fc6939368.webp",
   "plat": "egusi",
-  "auteur": "Honeydear",
+  "auteur": "Sasu photography",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Freshly_made_egusi_soup.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Egusi_soup_333.jpg"
  },
  {
-  "fichier": "ee2c598e2a.webp",
+  "fichier": "f291ec399a.webp",
   "plat": "egusi",
-  "auteur": "Joan Onanyo",
+  "auteur": "Ceentia",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Okra_soup,_melon_soup_and_catfish_stew.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Egusi_soup_and_Akpu.jpg"
+ },
+ {
+  "fichier": "f429acf7e1.webp",
+  "plat": "suya",
+  "auteur": "Honeybee5512",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nigerian_home_made_suya_and_sliced_onions.png"
  },
  {
   "fichier": "ea35f0bc63.webp",
@@ -204,18 +211,11 @@
   "page": "https://commons.wikimedia.org/wiki/File:Suya_(827408387).jpg"
  },
  {
-  "fichier": "d094703ecf.webp",
+  "fichier": "9eca807bae.webp",
   "plat": "suya",
-  "auteur": "Tope Asokere",
+  "auteur": "secretlondon123",
   "licence": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tope_Ayodeji_Asokere_Asokeretope8_(The_Northern_SUYA_Spot_Collection).jpg"
- },
- {
-  "fichier": "20bf0e402f.webp",
-  "plat": "suya",
-  "auteur": "Mahmoud Sabir97",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Viandes_aux_grillades.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Suya_take_away.jpg"
  },
  {
   "fichier": "0e1de08d7c.webp",
@@ -225,32 +225,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:1ACARAJE.jpg"
  },
  {
-  "fichier": "be6c0317cb.webp",
+  "fichier": "2f558b8f60.webp",
   "plat": "akara",
-  "auteur": "Tesleemah",
+  "auteur": "Ceentia",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Akara_balls.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Bean_cake_(Akara).jpg"
  },
  {
-  "fichier": "b634a600f5.webp",
+  "fichier": "6f1415fe15.webp",
   "plat": "akara",
-  "auteur": "AkinkuotuFunmi",
+  "auteur": "Afroscope",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Beans_Ball-Akara.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Beans_to_Bean_cake.jpg"
  },
  {
-  "fichier": "79f57d7836.webp",
+  "fichier": "aceb1982b9.webp",
   "plat": "akara",
-  "auteur": "Claudia Baiana",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Acaraje-Baiana.jpg"
+  "auteur": "Isaac Gyamfi Assumeng",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Koose_1.png"
  },
  {
-  "fichier": "301633a4c0.webp",
+  "fichier": "f303d847d3.webp",
   "plat": "moinmoin",
-  "auteur": "Nancy Nwachukwu",
+  "auteur": "Adefanike",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fried_plantain_and_moi_moi.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Ekuru.jpg"
  },
  {
   "fichier": "3b7b5fd08f.webp",
@@ -260,25 +260,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Health_benefits_of_Moinmoin.jpg"
  },
  {
-  "fichier": "faeb33877f.webp",
+  "fichier": "8c30c1146e.webp",
   "plat": "moinmoin",
-  "auteur": "Justdifference",
+  "auteur": "Mintech95",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Jamaican_Rice_served_with_grilled_Fish_and_Mixed_Salad_and_moi_moi_(Baked_beans).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Moin-moin.jpg"
  },
  {
-  "fichier": "7919653e3d.webp",
+  "fichier": "5de4e64293.webp",
   "plat": "moinmoin",
-  "auteur": "ProVeg International",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Moin-Moin-good.jpg"
+  "auteur": "Secretlondon",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MoinMoin_London.jpg"
  },
  {
-  "fichier": "699496a033.webp",
+  "fichier": "2a7d5fa471.webp",
   "plat": "kenkey",
-  "auteur": "Azorbli",
+  "auteur": "NanaYawBotar",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fante_Kenkey_(2).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Fante_kenkey_01.jpg"
  },
  {
   "fichier": "c98bf80441.webp",
@@ -302,75 +302,67 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ghanaian_Dish.JPG"
  },
  {
-  "fichier": "7eea7b2c85.webp",
+  "fichier": "e361ae9fb4.webp",
   "plat": "banku",
-  "auteur": "Jake Brown",
-  "licence": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Banku_ne_mako.jpg"
+  "auteur": "Nkansahrexford",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank,_fish_and_pepper_sauce_01.jpg"
  },
  {
-  "fichier": "8388e089a6.webp",
+  "fichier": "035a8bb989.webp",
   "plat": "banku",
-  "auteur": "Nancy Nwachukwu",
+  "auteur": "Hajia Hijjah",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Banku_soup_with_crab_and_fermented_maize.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Banku_a_Ghanaian_meal.jpg"
  },
  {
-  "fichier": "169c2f7732.webp",
+  "fichier": "f5a12177ed.webp",
   "plat": "banku",
-  "auteur": "Kwabena",
-  "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Banku.jpg"
+  "auteur": "Joekorle",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Banku_with_pepper,_tomato_and_onion_paste_(salted)..jpg"
  },
  {
-  "fichier": "32c1df2083.webp",
+  "fichier": "c84ad31fc2.webp",
   "plat": "banku",
-  "auteur": "sshreeves",
-  "licence": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Grilled_tilapia_with_banku.jpg"
+  "auteur": "Umuhiera",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Banku_1.jpg"
  },
  {
-  "fichier": "c1450964c8.webp",
+  "fichier": "e4a3d3343a.webp",
   "plat": "attieke",
-  "auteur": "Hanay",
+  "auteur": "Prillytee",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Attieke_in_Abidjan_C%C3%B4te_d%27Ivoire.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Attieke_and_chicken.jpg"
  },
  {
-  "fichier": "276e154ddc.webp",
+  "fichier": "d8ea58e8bb.webp",
   "plat": "attieke",
-  "auteur": "Papischou",
+  "auteur": "Fimalisa",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_Poisson_Fum%C3%A9.jpg",
-  "essai": true
+  "page": "https://commons.wikimedia.org/wiki/File:Attieke_au_poisson_capitaine.jpg"
  },
  {
-  "fichier": "50f50b9cc8.webp",
+  "fichier": "1f27cc102e.webp",
   "plat": "attieke",
-  "auteur": "AZIMIE",
+  "auteur": "Isabelle Christiane",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_au_Poisson.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Attieke_kedjenou.jpg"
  },
  {
-  "fichier": "f4165b98e0.webp",
+  "fichier": "f435b42715.webp",
   "plat": "attieke",
-  "auteur": "Mandanye",
+  "auteur": "Mognissan",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_au_poulet.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_poisson_thon_01.jpg"
  },
  {
-  "fichier": "2f681d6c59.webp",
+  "fichier": "1adc19ebfa.webp",
   "plat": "alloco",
-  "auteur": "BorisAhonon",
+  "auteur": "Isabelle Christiane",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Alloco_%26_claco_ivoirien_01.jpg"
- },
- {
-  "fichier": "d76b7e092f.webp",
-  "plat": "alloco",
-  "auteur": "Papischou",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Alloco_au_poulet_brais%C3%A9.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Alloco_au_poulet.jpg"
  },
  {
   "fichier": "b819393551.webp",
@@ -387,47 +379,47 @@
   "page": "https://commons.wikimedia.org/wiki/File:Le_populaire_alloco_poulet.jpg"
  },
  {
-  "fichier": "160409b5f7.webp",
-  "plat": "ndole",
-  "auteur": "Adesolive",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ndole.jpg"
+  "fichier": "ed770a90e3.webp",
+  "plat": "alloco",
+  "auteur": "Banane ivoirienne",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poisson_Aloko_A_la_Banane_Ivoirienne_Restaurant_Africain.JPG",
+  "essai": true
  },
  {
-  "fichier": "e3ed4bc0ba.webp",
+  "fichier": "e85a7ce68b.webp",
   "plat": "ndole",
-  "auteur": "Giftcup",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ndole_and_Ripe_Plantains.jpg"
+  "auteur": "TSAGSON BLACK",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_ndole_a_la_facon_Camerounaise.jpg"
  },
  {
   "fichier": "51e64e2a26.webp",
   "plat": "ndole",
   "auteur": "Coco lago",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A8_%C3%A0_la_viande,_morue_et_crevettes.jpg",
-  "essai": true
+  "page": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A8_%C3%A0_la_viande,_morue_et_crevettes.jpg"
  },
  {
-  "fichier": "2561d7a847.webp",
+  "fichier": "9fcf48917e.webp",
   "plat": "ndole",
-  "auteur": "FOTSA KELLY",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A9_SAWA.jpg"
+  "auteur": "Jimerveille",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A9.jpg"
  },
  {
-  "fichier": "50a0c096c9.webp",
-  "plat": "puffpuff",
-  "auteur": "Afrolems ; cropped by Off-shell",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nigerian-puff-puff-recipe_cropped.jpg"
+  "fichier": "96bf5aa467.webp",
+  "plat": "ndole",
+  "auteur": "PRA",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A9_camerounais.JPG"
  },
  {
-  "fichier": "dc2ac5cce8.webp",
+  "fichier": "3e0152604b.webp",
   "plat": "puffpuff",
-  "auteur": "Afrolems",
+  "auteur": "Alfa Shehu",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nigerian-puff-puff-recipe.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:A_Scoop_of_Joy.jpg"
  },
  {
   "fichier": "7f20268283.webp",
@@ -437,11 +429,26 @@
   "page": "https://commons.wikimedia.org/wiki/File:Poff_poff_2.jpg"
  },
  {
-  "fichier": "d7d5f5ff7c.webp",
+  "fichier": "6e1035755e.webp",
   "plat": "injera",
-  "auteur": "Lelaw Wondimu",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Firfir.JPG"
+  "auteur": "Ji-Elle",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Addis-Abeba-Injera.jpg"
+ },
+ {
+  "fichier": "119998238f.webp",
+  "plat": "injera",
+  "auteur": "Dr. Ondřej Havelka (cestovatel)",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Injera_is_served_without_meat_on_fasting_days,_Ethiopia.jpg",
+  "essai": true
+ },
+ {
+  "fichier": "dab46d7d01.webp",
+  "plat": "injera",
+  "auteur": "Andy Li",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Misir_Wot_and_Gomen_Besiga_-_Abyssinia,_Brighton.jpg"
  },
  {
   "fichier": "26ee7d09af.webp",
@@ -451,33 +458,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Tibs_in_Yod_Abyssinia.jpg"
  },
  {
-  "fichier": "a1b33fdfbf.webp",
-  "plat": "injera",
-  "auteur": "Descamps",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Assortiment_de_diff%C3%A9rentes_pr%C3%A9paration_%C3%A0_bases_de_l%C3%A9gumes_et_f%C3%A9culents,_bien_sur_servit_avec_de_l%27injara.JPG"
- },
- {
-  "fichier": "00fa6dbedc.webp",
-  "plat": "injera",
-  "auteur": "Abelzemichael",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Beyaynetu_Enjera.jpg",
-  "essai": true
- },
- {
-  "fichier": "5de00dfe0c.webp",
+  "fichier": "dec758c92b.webp",
   "plat": "ugali",
-  "auteur": "Shafiq Kayondo",
+  "auteur": "Moseslukyamuzi",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_health_food._Steamed_pumpkin,_avocado,_posho,_and_greens.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Africa_ugali_and_beans.jpg"
  },
  {
-  "fichier": "f088e76749.webp",
+  "fichier": "a2107adc9f.webp",
   "plat": "ugali",
-  "auteur": "Itrysohard",
+  "auteur": "Superchilum",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Eggs_lunch.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Kenyan_beef_fry.jpg"
+ },
+ {
+  "fichier": "f71bcee474.webp",
+  "plat": "ugali",
+  "auteur": "Manshoti",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kenyan_Ugali_with_spinach.jpg"
  },
  {
   "fichier": "87df831f23.webp",
@@ -487,11 +486,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Luwombo_served_with_matooke,_posho_and_chapatti.jpg"
  },
  {
-  "fichier": "86f3d7d72a.webp",
-  "plat": "ugali",
-  "auteur": "LifeinMombasa",
+  "fichier": "a0cf7765c9.webp",
+  "plat": "matoke",
+  "auteur": "Maxencia Namata",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pweza_and_Ugali.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Emere_Matooke_ne_Binyebwa_bye%27byenyanja.JPG"
+ },
+ {
+  "fichier": "801ef918bb.webp",
+  "plat": "matoke",
+  "auteur": "Patricia katusiime",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_preparation.jpg"
+ },
+ {
+  "fichier": "edaaf76937.webp",
+  "plat": "matoke",
+  "auteur": "Bswitaba",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matoke-Meat_Stew-Sukuma_Wiki.jpg"
  },
  {
   "fichier": "3efd50eb41.webp",
@@ -501,67 +514,46 @@
   "page": "https://commons.wikimedia.org/wiki/File:Matooke_and_chapati.jpg"
  },
  {
-  "fichier": "5ce230ab0b.webp",
-  "plat": "matoke",
-  "auteur": "Vebjorl",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ugandan_Food..JPG"
- },
- {
-  "fichier": "66e3d4468c.webp",
-  "plat": "matoke",
-  "auteur": "Denis kasozi",
-  "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Putting_matooke_on_the_plate.jpg"
- },
- {
-  "fichier": "5c75b57eca.webp",
+  "fichier": "d23c0c5d3a.webp",
   "plat": "nyamachoma",
-  "auteur": "Shyqo",
+  "auteur": "Zizounyc",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nyama_Choma_(BBQ_the_Kenyan_way).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Mishkaki_at_Coco_Beach,_Oysterbay..jpg"
  },
  {
-  "fichier": "08e2da94f3.webp",
+  "fichier": "fa88061d90.webp",
   "plat": "nyamachoma",
-  "auteur": "Shiku Ngigi",
+  "auteur": "Frank R. Mwasalukwa",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nyama_choma_-_Chapati.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Nyama_choma_Festival.jpg"
  },
  {
-  "fichier": "3cf64b80c6.webp",
-  "plat": "nyamachoma",
-  "auteur": "Kengitau254",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nyama_choma_in_nairobi_kenya.jpg"
- },
- {
-  "fichier": "2ca97d69d0.webp",
+  "fichier": "4fe4947a9d.webp",
   "plat": "tajine",
-  "auteur": "Missvain",
-  "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Layla_and_Friends_Volume_5_with_Sons_%26_Daughters_-_Stierch.jpg"
+  "auteur": "Marica Massaro",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Avezzano_cucina_-_spezzatino_in_tajine.jpg"
  },
  {
-  "fichier": "615a427062.webp",
+  "fichier": "b1ebc56c2f.webp",
   "plat": "tajine",
-  "auteur": "Everlind",
+  "auteur": "Marokistorique",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tajjine.jpg"
+ },
+ {
+  "fichier": "288fcf82c0.webp",
+  "plat": "tajine",
+  "auteur": "Iron Bishop",
   "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:ElectricalTajine1.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:IB_tajine_01.jpg"
  },
  {
-  "fichier": "7b3b33c234.webp",
+  "fichier": "f0605eca57.webp",
   "plat": "tajine",
-  "auteur": "Wicanto",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tagine_aux_olives_alg%C3%A9rien.jpg"
- },
- {
-  "fichier": "ca4afcf3c4.webp",
-  "plat": "tajine",
-  "auteur": "Ifni95",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tajine_Djaj_zitoune_maroc.jpg"
+  "auteur": "Tamorlan",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tajine_de_at%C3%BAn.jpg"
  },
  {
   "fichier": "cafbb10882.webp",
@@ -571,25 +563,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Braised_Lamb_Shanks_with_couscous.jpg"
  },
  {
-  "fichier": "bb4597cc00.webp",
+  "fichier": "655c0439d5.webp",
   "plat": "couscous",
-  "auteur": "Etudi5",
-  "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Couscous_b%C3%A9ninois.jpg"
- },
- {
-  "fichier": "a06b85acfd.webp",
-  "plat": "couscous",
-  "auteur": "Marshiayers",
+  "auteur": "Photo : D. R.",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Thiere_Senegalese_couscous_with_lamb.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Couscous_Blid%C3%A9en.png"
  },
  {
-  "fichier": "72d2983d87.webp",
+  "fichier": "f06ff1009c.webp",
   "plat": "couscous",
-  "auteur": "Ebushnaq",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Palestinian_couscous.jpg"
+  "auteur": "Stacy Spensley",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Couscous_with_curried_chickpeas.jpg"
+ },
+ {
+  "fichier": "918b762cba.webp",
+  "plat": "couscous",
+  "auteur": "Pohled 111",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuscus_se_zeleninou_-_zahradn%C3%AD_raut_15.jpg"
  },
  {
   "fichier": "643ab6b7ee.webp",
@@ -599,39 +591,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bastila_semma.jpg"
  },
  {
-  "fichier": "6555e71af7.webp",
+  "fichier": "0405a614c8.webp",
   "plat": "pastilla",
-  "auteur": "Weetjesman",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Moroccan_Pastilla.jpg"
+  "auteur": "Bex.Walton",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pastilla_au_poulet_et_sucre_glace.jpg"
  },
  {
-  "fichier": "a84e79a795.webp",
+  "fichier": "a0487d96d1.webp",
   "plat": "pastilla",
-  "auteur": "Anthere",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:WikiChallenge_2024_during_POLA_in_Rabat_18.jpg"
+  "auteur": "kochtopf",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pastilla_marocaine_recouverte_de_sucre_glace.jpg"
  },
  {
-  "fichier": "22f5767cff.webp",
+  "fichier": "88a963351f.webp",
   "plat": "pastilla",
-  "auteur": "Fatima zahra Charif Khalifi",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pastilla_au_poulet_et_amandes.jpg"
+  "auteur": "Marokistorique",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A8%D8%B5%D8%B7%D9%8A%D9%84%D8%A9.jpg"
  },
  {
-  "fichier": "ff04e34a8c.webp",
+  "fichier": "55ff4d35a5.webp",
   "plat": "koshari",
-  "auteur": "Usamas1",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Foodonia.com-koshary.jpg"
- },
- {
-  "fichier": "bed79e0f96.webp",
-  "plat": "koshari",
-  "auteur": "Fred Cherrygarden",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Koshary_in_Khan_el_Khalili.jpg"
+  "auteur": "David Lisbona from Haifa, Israel",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_dlisbona_-_A_tasty_meal_for_2_Egyptian_pounds.jpg"
  },
  {
   "fichier": "0066285a5d.webp",
@@ -641,11 +626,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Koshary,_small_plate.jpg"
  },
  {
-  "fichier": "3886957e20.webp",
+  "fichier": "47f0a0e694.webp",
   "plat": "koshari",
-  "auteur": "Diego Delso",
+  "auteur": "Ashashyou",
   "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Koshary,_gastronom%C3%ADa_egipcia.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Kushari_and_Hawawshi.jpg"
+ },
+ {
+  "fichier": "ee358fb154.webp",
+  "plat": "koshari",
+  "auteur": "Turnopoems",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zooba-koshari.jpg"
+ },
+ {
+  "fichier": "2fc1a14272.webp",
+  "plat": "ful",
+  "auteur": "Emnamizouni",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Broad_Bean_Dish_1.jpg"
  },
  {
   "fichier": "0a45072317.webp",
@@ -655,103 +654,89 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ful_medames_(cropped).jpg"
  },
  {
-  "fichier": "47943a56c1.webp",
+  "fichier": "e36fb5445e.webp",
   "plat": "ful",
-  "auteur": "Tarboosh",
+  "auteur": "News From Jerusalem",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hummus_and_Ful.jpg"
+ },
+ {
+  "fichier": "bfbcb27ecd.webp",
+  "plat": "chakchouka",
+  "auteur": "Andy Li",
   "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ful_Mudammas.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:SHAKSHUKA_%26_FETA_-_The_Meeting_Place_2025-06-28.jpg"
  },
  {
-  "fichier": "623ddf249e.webp",
-  "plat": "ful",
-  "auteur": "Eaeeae",
-  "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D9%81%D9%88%D9%84_%D8%AD%D9%84%D8%A8%D9%89_%D9%85%D9%82%D8%B7%D9%88%D8%B9.jpg"
- },
- {
-  "fichier": "91ffe9259b.webp",
-  "plat": "ful",
-  "auteur": "Melaad2009",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D9%81%D9%88%D9%84_%D9%85%D8%B5%D8%B1%D9%89_%D8%A8%D8%A7%D9%84%D8%B7%D8%AD%D9%8A%D9%86%D8%A9.jpg"
- },
- {
-  "fichier": "729c94285a.webp",
+  "fichier": "d90b057c1b.webp",
   "plat": "chakchouka",
-  "auteur": "Simply Aviation",
-  "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:12-FEB-2024_-_OS201_VIE-FRA_(OE-LBO_-_A320)_(03).jpg"
+  "auteur": "Gilabrand",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_011.jpg"
  },
  {
-  "fichier": "61ce01de3b.webp",
+  "fichier": "d499090023.webp",
   "plat": "chakchouka",
-  "auteur": "Soumendrak",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Breakfast_of_bread_and_shakshuka_at_Artjuna_cafe,_Goa.jpg"
- },
- {
-  "fichier": "ce09a51579.webp",
-  "plat": "chakchouka",
-  "auteur": "Karim2k",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Couscous_take_11.jpg"
- },
- {
-  "fichier": "6a9cb89dc2.webp",
-  "plat": "chakchouka",
-  "auteur": "Harmonide",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cuciniello_foggiano.jpg",
+  "auteur": "Calliopejen1",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
   "essai": true
  },
  {
-  "fichier": "1841240032.webp",
+  "fichier": "9eb88d6423.webp",
+  "plat": "chakchouka",
+  "auteur": "FranHogan",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_eggs_for_breakfast.jpg"
+ },
+ {
+  "fichier": "17b5b77462.webp",
   "plat": "harira",
-  "auteur": "Mountaflou",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Harira_d%27aflou.jpg"
+  "auteur": "Interstates",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harira_fyldig_marrokansk_suppe.jpg"
  },
  {
-  "fichier": "33245c7df4.webp",
+  "fichier": "d18c0385ba.webp",
   "plat": "harira",
-  "auteur": "وهراني",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Harira_oranaise.png"
+  "auteur": "Kattusa24",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Harira.png"
  },
  {
-  "fichier": "cf95738f50.webp",
+  "fichier": "6c3d21f965.webp",
   "plat": "harira",
-  "auteur": "Anasmamidi",
+  "auteur": "Marokistorique",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Morocco_soup.jpg"
+ },
+ {
+  "fichier": "d4495777ee.webp",
+  "plat": "chebakia",
+  "auteur": "El Mono Español",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Harira_de_tafilalet.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Shbak%C3%ADa_en_Arcach%C3%B3n_(Francia).jpg"
  },
  {
-  "fichier": "90fc13aba0.webp",
+  "fichier": "8625b07c09.webp",
   "plat": "chebakia",
-  "auteur": "Indif",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Chebakia.jpg"
- },
- {
-  "fichier": "5a88b46ad9.webp",
-  "plat": "chebakia",
-  "auteur": "Werner100359",
+  "auteur": "Orlysi",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fes-Morocco_08.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%91%D7%A7%D7%99%D7%99%D7%94_%D7%A2%D7%95%D7%92%D7%99%D7%95%D7%AA_%D7%9E%D7%A8%D7%95%D7%A7%D7%90%D7%99%D7%95%D7%AA_%D7%97%D7%99%D7%A0%D7%94.jpg"
  },
  {
-  "fichier": "f42fc9e7c2.webp",
+  "fichier": "2c656853d8.webp",
   "plat": "chebakia",
-  "auteur": "Zeinebtakouti",
+  "auteur": "Samira hiba",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Makroudh_P%C3%A2tisserie_tunisienne_12.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D9%8A%D8%A9.jpg"
  },
  {
-  "fichier": "82a453d383.webp",
+  "fichier": "f617482ad8.webp",
   "plat": "chebakia",
-  "auteur": "לליב גל",
-  "licence": "CC BY 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_49804_mimouna_celebrations.jpg"
+  "auteur": "Zouhir",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D9%83%D8%B1%D9%8A%D9%88%D8%B4.JPG"
  },
  {
   "fichier": "18d518b2d9.webp",
@@ -761,76 +746,53 @@
   "page": "https://commons.wikimedia.org/wiki/File:Baghrir_patisserie_algerienne.jpg"
  },
  {
-  "fichier": "0767b9371b.webp",
-  "plat": "msemen",
-  "auteur": "Popo le Chien",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Msemmem.jpg",
-  "essai": true
- },
- {
-  "fichier": "b2bad7948e.webp",
-  "plat": "msemen",
-  "auteur": "Indif",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Msemmen-Ghrayef.jpg"
- },
- {
-  "fichier": "6dbde5dbd5.webp",
-  "plat": "msemen",
-  "auteur": "Muhammed amine benloulou",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A8%D9%82_%D8%A7%D9%84%D9%85%D8%B3%D9%85%D9%86.jpg"
- },
- {
-  "fichier": "c151b21d2f.webp",
-  "plat": "msemen",
-  "auteur": "Madapineapple",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Msemen.jpg"
- },
- {
-  "fichier": "80f8651754.webp",
-  "plat": "lablabi",
-  "auteur": "Mohatatou",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Lablabi_%C3%A0_Paris,_2019.jpg",
-  "essai": true
- },
- {
-  "fichier": "d0d15e63ba.webp",
-  "plat": "lablabi",
-  "auteur": "Drmaik",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Lablabi.jpg"
- },
- {
-  "fichier": "4555a8199b.webp",
-  "plat": "lablabi",
-  "auteur": "Yamen",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Lablebi_Tunisian_dish.jpg"
- },
- {
-  "fichier": "48b0a1b550.webp",
-  "plat": "lablabi",
-  "auteur": "Jvsxm",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Leblebitounsi.jpg"
- },
- {
-  "fichier": "b6d702b408.webp",
-  "plat": "brik",
-  "auteur": "Muckster",
+  "fichier": "357e578d57.webp",
+  "plat": "baghrir",
+  "auteur": "Tamorlan",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Brikdish.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Beghrir_(Homemade).jpg"
  },
  {
-  "fichier": "45fa946c14.webp",
-  "plat": "brik",
-  "auteur": "Meriemou",
+  "fichier": "4d153d7e45.webp",
+  "plat": "msemen",
+  "auteur": "50musta",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Msammen.jpg"
+ },
+ {
+  "fichier": "55355d0897.webp",
+  "plat": "msemen",
+  "auteur": "Tamorlan",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rghaif_(detalle).jpg"
+ },
+ {
+  "fichier": "8bf692e318.webp",
+  "plat": "lablabi",
+  "auteur": "KaoutherBed",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Brika_tunisia.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Labb.jpg"
+ },
+ {
+  "fichier": "5f8afcf4aa.webp",
+  "plat": "lablabi",
+  "auteur": "Touzrimounir",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lablabi_1.JPG"
+ },
+ {
+  "fichier": "10647c6494.webp",
+  "plat": "lablabi",
+  "auteur": "Mayssabrahem",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wiki_Loves_Africa_Cuisine_Partagez_vos_photos_avec_le_reste_du_monde.jpg"
+ },
+ {
+  "fichier": "29292887c9.webp",
+  "plat": "brik",
+  "auteur": "Kaouther Bedoui",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brikka_arbi.jpg"
  },
  {
   "fichier": "3f33f924b9.webp",
@@ -847,47 +809,60 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ecole_primaire_Habib_Bourguiba_Djerba_WikiChallenge_2022_10.jpg"
  },
  {
-  "fichier": "9288badbf4.webp",
-  "plat": "bunnychow",
-  "auteur": "David Berkowitz from New York, NY, USA",
-  "licence": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bunny_Chow.jpg"
- },
- {
-  "fichier": "818848bfa4.webp",
-  "plat": "bunnychow",
-  "auteur": "EricEnfermero",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bunnychow.jpg"
- },
- {
-  "fichier": "549f77fed6.webp",
-  "plat": "bunnychow",
-  "auteur": "Djreddy1985",
+  "fichier": "fa4736d323.webp",
+  "plat": "brik",
+  "auteur": "Madbmd",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Durban%27s_Famous_Mutton_Bunny_Chow.jpg",
-  "essai": true
+  "page": "https://commons.wikimedia.org/wiki/File:The_Brika.jpg"
  },
  {
-  "fichier": "e60285fa3e.webp",
+  "fichier": "4e797f587f.webp",
+  "plat": "bunnychow",
+  "auteur": "Andy Li",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bunny_Chow_with_Lamb_%26_Potato_-_African_Chow_2023-07-27.jpg"
+ },
+ {
+  "fichier": "913129e47d.webp",
+  "plat": "bunnychow",
+  "auteur": "Lucinda jolly",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_Curry_Bunny_Chow.JPG"
+ },
+ {
+  "fichier": "795ffd4831.webp",
+  "plat": "bunnychow",
+  "auteur": "Palesalepheana",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kota,_Bunnychow_sa.jpg"
+ },
+ {
+  "fichier": "25f59a871d.webp",
   "plat": "biltong",
-  "auteur": "Jamsta at English Wikipedia",
+  "auteur": "Sebastian von Kracht",
   "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:BiltongStokkies.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Biltong_at_butcher_shop_joburg_sa_1.jpg"
  },
  {
-  "fichier": "881a547a06.webp",
+  "fichier": "3794211d03.webp",
   "plat": "biltong",
-  "auteur": "Delia du Plessis",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sliced_Biltong.jpg"
+  "auteur": "Xemenendura",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Biltong_en_Cartagena.jpg"
  },
  {
-  "fichier": "4547eb8bab.webp",
+  "fichier": "3391810f26.webp",
+  "plat": "biltong",
+  "auteur": "JupiterKB",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Biltong_Botswana.jpg"
+ },
+ {
+  "fichier": "b9fb324266.webp",
   "plat": "merguez",
-  "auteur": "The Meat Case",
-  "licence": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Lamb_Merguez.jpg"
+  "auteur": "Rainer Z ...",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bratwurst-1.jpg"
  },
  {
   "fichier": "6873a66048.webp",
@@ -897,18 +872,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Merguez_sausage,_Icosium,_Paris_001.jpg"
  },
  {
-  "fichier": "9936071d6c.webp",
-  "plat": "merguez",
-  "auteur": "GeeJo",
-  "licence": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Merguez_sausages.jpg"
- },
- {
   "fichier": "f2bc375535.webp",
   "plat": "merguez",
   "auteur": "Lepticed7",
   "licence": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Merguez.jpg"
+ },
+ {
+  "fichier": "eab52b8baf.webp",
+  "plat": "sakasaka",
+  "auteur": "T.K. Naliaka",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moambe_-_noix_de_palme_sauce_with_chicken.jpg"
+ },
+ {
+  "fichier": "bb62f89adb.webp",
+  "plat": "sakasaka",
+  "auteur": "Angéla Bérénice GOUNOUMOUNDJOU",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saka_saka.jpg"
  },
  {
   "fichier": "f6815b45f0.webp",
@@ -918,6 +900,20 @@
   "page": "https://commons.wikimedia.org/wiki/File:Moamba_traditional_dish_in_Luanda.JPG"
  },
  {
+  "fichier": "5fe853edd1.webp",
+  "plat": "sakasaka",
+  "auteur": "Brigade Piron",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poulet_%C3%A0_la_moambe.JPG"
+ },
+ {
+  "fichier": "ad5333ef6a.webp",
+  "plat": "asida",
+  "auteur": "w:en:User:Hakeem.gadi",
+  "licence": "GFDL",
+  "page": "https://commons.wikimedia.org/wiki/File:Eating_Asida_(cropped).JPG"
+ },
+ {
   "fichier": "98a324e303.webp",
   "plat": "asida",
   "auteur": "Jaw101ie",
@@ -925,46 +921,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Libyan_Asida.jpg"
  },
  {
-  "fichier": "7809275ee7.webp",
+  "fichier": "a17ae98c51.webp",
   "plat": "asida",
-  "auteur": "محمد علي اسحاق",
+  "auteur": "Alzain Mohammed",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9.jpg"
  },
  {
-  "fichier": "0e8e7c9d3a.webp",
-  "plat": "asida",
-  "auteur": "Ghada Elajb",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D9%88%D9%85%D9%84%D8%A7%D8%AD_%D8%B1%D9%88%D8%A8.jpg"
- },
- {
-  "fichier": "ff67c5adaf.webp",
+  "fichier": "341d061074.webp",
   "plat": "suya",
-  "auteur": "Ooreoluwa4578420",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nigerian_Beef-Suya.jpg"
+  "auteur": "Obasi Ogbeyialu Precious",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suya_(Roasted_grilled_beef).jpg"
  },
  {
-  "fichier": "33caa2fe30.webp",
+  "fichier": "6fbc9f0ca5.webp",
   "plat": "baghrir",
-  "auteur": "Dahbi fatima zahrae",
+  "auteur": "Samira hiba",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%BA%D8%B1%D9%8A%D8%B1_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A_%D9%85%D8%B9_%D8%A7%D9%84%D8%B4%D8%A7%D9%8A.png"
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%BA%D8%B1%D9%8A%D8%B1_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D9%8A.jpg"
  },
  {
-  "fichier": "ff6e3c125c.webp",
-  "plat": "sakasaka",
-  "auteur": "Mutiganda",
+  "fichier": "eb17db70ce.webp",
+  "plat": "msemen",
+  "auteur": "هشام أبورجاء",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:ISOMBE.jpg"
- },
- {
-  "fichier": "de1762ce25.webp",
-  "plat": "sakasaka",
-  "auteur": "BalukuBrian",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sombe_sauce_served_with_kalo_and_avocado.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D9%85%D9%86_%D8%B9%D8%A7%D9%85%D8%B1.jpg"
  },
  {
   "fichier": "9e97d120d6.webp",
@@ -974,31 +956,31 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ecole_primaire_Habib_Bourguiba_Djerba_WikiChallenge_2022_06_(cropped).jpg"
  },
  {
-  "fichier": "eb9166253a.webp",
+  "fichier": "87c595ae59.webp",
   "plat": "gombo",
-  "auteur": "Kadı",
+  "auteur": "yomi955",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Miso_soup_with_okra_and_nagaimo_by_yomi955.jpg"
+ },
+ {
+  "fichier": "2ca8170c4f.webp",
+  "plat": "gombo",
+  "auteur": "YusufuAM",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tuwo_Miyan_Kubewa.jpg"
+ },
+ {
+  "fichier": "983596ce45.webp",
+  "plat": "gombo",
+  "auteur": "Estrella230",
   "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bamya_%C3%87orbas%C4%B1,_Konya.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Sauce_gombo_aux_crabes_avec_poisson.jpg"
  },
  {
-  "fichier": "849c54709e.webp",
+  "fichier": "e8f6dc775c.webp",
   "plat": "gombo",
-  "auteur": "Creativity special",
+  "auteur": "Uduak123",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Okro_soup_with_shrimps,dried_fish,cow_leg_and_tail_with_meat.jpg"
- },
- {
-  "fichier": "4649fb0a43.webp",
-  "plat": "gombo",
-  "auteur": "Agoundote09",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sauce_gombo_accompagn%C3%A9_de_pate_de_mais_recycl%C3%A9.jpg"
- },
- {
-  "fichier": "8ba5d772e6.webp",
-  "plat": "gombo",
-  "auteur": "Akum20",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fresh_okra_soup.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_Nigerian_Ogbono_Soup.jpg"
  }
 ]

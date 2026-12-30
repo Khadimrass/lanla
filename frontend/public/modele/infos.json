@@ -23,7 +23,6 @@
   "koshari",
   "lablabi",
   "mafe",
-  "mandazi",
   "matoke",
   "merguez",
   "moinmoin",
@@ -37,7 +36,6 @@
   "tajine",
   "thieboudienne",
   "ugali",
-  "vetkoek",
   "waakye",
   "yassa",
   "autre"
@@ -54,104 +52,102 @@
   0.225
  ],
  "biais": [
-  0.0072,
-  -0.01173,
-  -0.04298,
-  0.00827,
-  -0.01074,
-  0.02364,
-  0.02161,
-  -0.00987,
-  -0.03017,
-  0.01562,
-  -0.02919,
-  -0.00595,
-  0.03498,
-  0.0485,
-  -0.02457,
-  -0.01546,
-  -0.06398,
-  0.02433,
-  0.01415,
-  0.04989,
-  0.0258,
-  -0.02662,
-  -0.0007,
-  -0.06559,
-  0.0395,
-  -0.0375,
-  0.01926,
-  -0.04857,
-  0.01959,
-  -0.04212,
-  -0.01201,
-  -0.00324,
-  -0.03606,
-  -0.04317,
-  -0.02042,
-  -0.03436,
-  0.01841,
-  -0.04626,
-  0.01643,
-  0.02528,
-  0.07975
+  -0.00222,
+  0.00838,
+  -0.05617,
+  -0.0013,
+  -0.08346,
+  0.0007,
+  -0.05167,
+  -0.04926,
+  -0.0188,
+  -0.04053,
+  -0.04452,
+  0.05222,
+  0.01227,
+  0.04877,
+  0.00644,
+  -0.02454,
+  0.00452,
+  0.02759,
+  -0.02673,
+  0.05096,
+  0.00972,
+  -0.05537,
+  -0.04041,
+  -0.00841,
+  -0.0075,
+  0.01816,
+  -0.08286,
+  -0.04529,
+  -0.04558,
+  -0.04525,
+  -0.03627,
+  0.02459,
+  -0.03515,
+  0.06857,
+  -0.02928,
+  0.02318,
+  -0.01881,
+  -0.00502,
+  0.03076
  ],
- "temperature": 0.725,
- "seuil": 0.32,
- "poids": 21538665,
+ "temperature": 0.6,
+ "seuil": 0.47,
+ "poids": 21537505,
  "mesures": {
   "photos": 1861,
   "auteurs": 960,
-  "test": 401,
-  "juste": 0.7531,
-  "dans_trois": 0.9302,
+  "test": 393,
+  "juste": 0.7557,
+  "dans_trois": 0.9288,
   "refus": {
-   "photos": 132,
-   "refusees": 110,
-   "connus_refuses": 38
+   "photos": 133,
+   "refusees": 109,
+   "connus_refuses": 51
   },
   "plats": {
    "akara": {
     "test": 16,
-    "trouves": 12,
-    "confondu": "puffpuff",
+    "trouves": 14,
+    "confondu": "moinmoin",
     "photos": 74
    },
    "alloco": {
     "test": 16,
-    "trouves": 13,
-    "confondu": "akara",
+    "trouves": 15,
     "photos": 78
    },
    "asida": {
-    "test": 4,
+    "test": 5,
     "trouves": 2,
+    "confondu": "fufu",
     "photos": 20
    },
    "attieke": {
     "test": 10,
-    "trouves": 9,
+    "trouves": 8,
     "photos": 50
    },
    "baghrir": {
-    "test": 2,
-    "trouves": 1,
+    "test": 3,
+    "trouves": 2,
     "photos": 13
    },
    "banku": {
     "test": 11,
-    "trouves": 6,
-    "confondu": "ugali",
+    "trouves": 5,
+    "confondu": "fufu",
     "photos": 53
    },
    "biltong": {
     "test": 4,
-    "trouves": 3,
+    "trouves": 2,
     "photos": 18
    },
    "brik": {
-    "test": 6,
-    "trouves": 6,
+    "test": 5,
+    "trouves": 4,
     "photos": 24
    },
    "bunnychow": {
@@ -161,29 +157,28 @@
    },
    "chakchouka": {
     "test": 15,
-    "trouves": 11,
-    "confondu": "tajine",
+    "trouves": 14,
     "photos": 69
    },
    "chebakia": {
-    "test": 6,
-    "trouves": 6,
+    "test": 8,
+    "trouves": 8,
     "photos": 30
    },
    "couscous": {
     "test": 37,
-    "trouves": 30,
-    "confondu": "attieke",
+    "trouves": 31,
+    "confondu": "tajine",
     "photos": 184
    },
    "egusi": {
     "test": 9,
-    "trouves": 9,
+    "trouves": 7,
     "photos": 41
    },
    "fufu": {
-    "test": 29,
-    "trouves": 22,
+    "test": 28,
+    "trouves": 23,
     "confondu": "ugali",
     "photos": 135
    },
@@ -194,12 +189,13 @@
    },
    "gombo": {
     "test": 7,
-    "trouves": 5,
+    "trouves": 2,
+    "confondu": "tajine",
     "photos": 32
    },
    "harira": {
     "test": 3,
-    "trouves": 3,
+    "trouves": 2,
     "photos": 15
    },
    "injera": {
@@ -209,13 +205,13 @@
    },
    "jollof": {
     "test": 24,
-    "trouves": 19,
+    "trouves": 21,
     "photos": 116
    },
    "kenkey": {
     "test": 13,
-    "trouves": 11,
-    "confondu": "banku",
+    "trouves": 9,
+    "confondu": "moinmoin",
     "photos": 65
    },
    "koshari": {
@@ -224,68 +220,61 @@
     "photos": 24
    },
    "lablabi": {
-    "test": 5,
+    "test": 6,
     "trouves": 5,
     "photos": 21
    },
    "mafe": {
     "test": 7,
     "trouves": 4,
-    "confondu": "harira",
     "photos": 33
-   },
-   "mandazi": {
-    "test": 4,
-    "trouves": 2,
-    "photos": 0
    },
    "matoke": {
     "test": 8,
-    "trouves": 2,
-    "confondu": "fufu",
+    "trouves": 5,
     "photos": 40
    },
    "merguez": {
     "test": 4,
-    "trouves": 2,
+    "trouves": 4,
     "photos": 20
    },
    "moinmoin": {
-    "test": 10,
-    "trouves": 3,
-    "confondu": "alloco",
+    "test": 9,
+    "trouves": 4,
+    "confondu": "kenkey",
     "photos": 45
    },
    "msemen": {
-    "test": 5,
-    "trouves": 3,
-    "confondu": "brik",
+    "test": 4,
+    "trouves": 4,
     "photos": 18
    },
    "ndole": {
     "test": 5,
-    "trouves": 5,
+    "trouves": 3,
+    "confondu": "ugali",
     "photos": 25
    },
    "nyamachoma": {
     "test": 3,
-    "trouves": 2,
+    "trouves": 0,
+    "confondu": "suya",
     "photos": 15
    },
    "pastilla": {
     "test": 7,
-    "trouves": 3,
+    "trouves": 4,
     "photos": 29
    },
    "puffpuff": {
     "test": 5,
-    "trouves": 2,
-    "confondu": "akara",
+    "trouves": 4,
     "photos": 22
    },
    "sakasaka": {
-    "test": 8,
-    "trouves": 6,
+    "test": 7,
+    "trouves": 3,
     "photos": 32
    },
    "suya": {
@@ -299,32 +288,26 @@
     "photos": 135
    },
    "thieboudienne": {
-    "test": 10,
-    "trouves": 8,
+    "test": 9,
+    "trouves": 7,
     "confondu": "couscous",
     "photos": 43
    },
    "ugali": {
-    "test": 27,
-    "trouves": 24,
+    "test": 28,
+    "trouves": 19,
+    "confondu": "attieke",
     "photos": 135
    },
-   "vetkoek": {
-    "test": 3,
-    "trouves": 0,
-    "confondu": "gombo",
-    "photos": 0
-   },
    "waakye": {
-    "test": 9,
-    "trouves": 7,
-    "confondu": "jollof",
+    "test": 8,
+    "trouves": 5,
+    "confondu": "moinmoin",
     "photos": 38
    },
    "yassa": {
     "test": 6,
-    "trouves": 2,
-    "confondu": "pastilla",
+    "trouves": 3,
     "photos": 30
    }
   }

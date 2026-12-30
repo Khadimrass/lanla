@@ -344,21 +344,6 @@
    "nuit": "#2f0b07"
   }
  },
- "mandazi": {
-  "fichier": "bcc4b313c2.webp",
-  "auteur": "The original uploader was ChildofMidnight at English Wikipedia .",
-  "licence": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
-  "nappe": {
-   "sombre": false,
-   "fond": "#f6a900",
-   "encre": "#2f1a00",
-   "fort": "#aa7407",
-   "autre": "#3f3d9c",
-   "clair": "#fef0dc",
-   "nuit": "#2f1a00"
-  }
- },
  "matoke": {
   "fichier": "183fe9e45e.webp",
   "auteur": "B722N",
@@ -552,21 +537,6 @@
    "autre": "#4e5200",
    "clair": "#def9f2",
    "nuit": "#00261d"
-  }
- },
- "vetkoek": {
-  "fichier": "52187ff8cc.webp",
-  "auteur": "Attiem",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Magwinya(Fatcakes).JPG",
-  "nappe": {
-   "sombre": false,
-   "fond": "#fda074",
-   "encre": "#3d0b00",
-   "fort": "#ce5704",
-   "autre": "#544f00",
-   "clair": "#fdeee8",
-   "nuit": "#3d0b00"
   }
  },
  "waakye": {
