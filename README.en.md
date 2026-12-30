@@ -6,7 +6,7 @@ Take a photo of an African dish: Lanla tells you its name, where it comes from, 
 
 ![The answer: the name of the dish, its story, and a wax-print cloth woven from the colours of the photo](docs/captures/reponse.webp)
 
-- **40 dishes**, from Morocco to South Africa: thieboudienne, attiéké, injera, ndolé, koshari, ugali, bunny chow and more.
+- **38 dishes**, from Morocco to South Africa: thieboudienne, attiéké, injera, ndolé, koshari, ugali, bunny chow and more.
 - **The photo never leaves the phone.** The neural network runs in the browser, with no server.
 - **It can say no.** A pizza or a cat gets “this one, I don't know”.
 - **You or the machine:** ten photos the model has never seen, to guess before it does.
@@ -19,10 +19,10 @@ Measured in a real browser, on photos taken by people whose pictures the model h
 
 | | |
 |---|---|
-| Right dish on the first guess, over 401 photos | **75%** |
+| Right dish on the first guess, over 393 photos | **76%** |
 | Right dish among the first three guesses | **93%** |
-| Photos of something else turned down | 110 of 132 |
-| Known dishes wrongly turned down | 38 of 401 |
+| Photos of something else turned down | 109 of 133 |
+| Known dishes wrongly turned down | 51 of 393 |
 
 Some dishes remain hard: white doughs (fufu, banku, ugali) get mixed up, and yassa lacks examples. The Method page of the site gives the score of each one.
 
@@ -36,7 +36,7 @@ Wikimedia Commons ──> sorted by eye ──> training ──> compression ─
 1. **The photos** (`outils/photos.py`) come from Wikimedia Commons, with their author and licence, through a GitHub Actions job.
 2. **The sorting** (`lanla/ecartees.csv`) removed 1,990 images: markets, portraits, and everything that shares its name with a dish. “Bastilla” is also a moth, “Pilau” an island in Tunisia.
 3. **The split** (`lanla/partage.py`) keeps all the photos by one photographer in the same set. Otherwise ten views of the same plate would end up in both training and test, and the score would be wrong.
-4. **The model** (`lanla/modele.py`) starts from a public network (TinyViT-21M), chosen out of eleven by cross-validation. Its head scores each area of the photo and the answer is the average of those scores, so “where I looked” shows the exact computation.
+4. **The model** (`lanla/modele.py`) starts from a public network (TinyViT-21M), chosen out of eleven by cross-validation. Its head scores each area of the photo and the answer is the average of those scores, so “where I looked” shows the exact computation. A larger network (SigLIP) acted as its teacher during training.
 5. **The compression** (`lanla/compresser.py`) stores each weight in 8 bits with one scale per channel. Standard quantisation cost nine points of accuracy on the first try. This one costs nothing measurable.
 6. **The site** (`frontend/`): React, TypeScript, ONNX Runtime Web in a Web Worker. The colours of the cloth are found by k-means in the OKLab space.
 
