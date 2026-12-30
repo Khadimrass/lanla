@@ -1,0 +1,602 @@
+{
+ "akara": {
+  "fichier": "91fb1ee8a3.webp",
+  "auteur": "Psalmbusy",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Akara_Okpoto_02.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#62160a",
+   "encre": "#f8eed1",
+   "fort": "#e24b31",
+   "autre": "#c5a108",
+   "clair": "#fee9e5",
+   "nuit": "#2e0b05"
+  }
+ },
+ "alloco": {
+  "fichier": "41f214c1ad.webp",
+  "auteur": "Afrofoodie",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Un_plat_d%27alloco_Fried_Plantains.JPG",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fe9a99",
+   "encre": "#400311",
+   "fort": "#ed0a3b",
+   "autre": "#783a00",
+   "clair": "#feeded",
+   "nuit": "#400311"
+  }
+ },
+ "asida": {
+  "fichier": "98a324e303.webp",
+  "auteur": "Jaw101ie",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Libyan_Asida.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#d8df91",
+   "encre": "#222100",
+   "fort": "#828800",
+   "autre": "#753c00",
+   "clair": "#f2f4de",
+   "nuit": "#222100"
+  }
+ },
+ "attieke": {
+  "fichier": "d73022fdd4.webp",
+  "auteur": "Zak Le Messager",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9_poisson.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#bac275",
+   "encre": "#222100",
+   "fort": "#808802",
+   "autre": "#8d1a1a",
+   "clair": "#f1f4de",
+   "nuit": "#222100"
+  }
+ },
+ "baghrir": {
+  "fichier": "0b6b27d979.webp",
+  "auteur": "فاطمة الزهراء",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%BA%D8%B1%D9%8A%D8%B1.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#afee66",
+   "encre": "#182400",
+   "fort": "#5e9204",
+   "autre": "#704001",
+   "clair": "#ebf6e1",
+   "nuit": "#182400"
+  }
+ },
+ "banku": {
+  "fichier": "1059391b33.webp",
+  "auteur": "Nkansahrexford",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank,_fish_and_pepper_sauce_06.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fec7cc",
+   "encre": "#3f0318",
+   "fort": "#ec0056",
+   "autre": "#684504",
+   "clair": "#feedee",
+   "nuit": "#3f0318"
+  }
+ },
+ "biltong": {
+  "fichier": "e60285fa3e.webp",
+  "auteur": "Jamsta at English Wikipedia",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BiltongStokkies.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#d0ba6d",
+   "encre": "#2a1d00",
+   "fort": "#997e04",
+   "autre": "#8d1b17",
+   "clair": "#f8f2dc",
+   "nuit": "#2a1d00"
+  }
+ },
+ "brik": {
+  "fichier": "45fa946c14.webp",
+  "auteur": "Meriemou",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brika_tunisia.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#f3ab09",
+   "encre": "#2e1a00",
+   "fort": "#a87500",
+   "autre": "#8c1736",
+   "clair": "#fdf0dc",
+   "nuit": "#2e1a00"
+  }
+ },
+ "bunnychow": {
+  "fichier": "570caa7449.webp",
+  "auteur": "Robert Rutherford",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Durban_Bunny_Chow.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fd9c93",
+   "encre": "#40030c",
+   "fort": "#ee0d26",
+   "autre": "#005c3f",
+   "clair": "#feedec",
+   "nuit": "#40030c"
+  }
+ },
+ "chakchouka": {
+  "fichier": "23daf4ee4c.webp",
+  "auteur": "Junbinhuang",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_Dish.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#4bd990",
+   "encre": "#00280e",
+   "fort": "#05995c",
+   "autre": "#8d1b17",
+   "clair": "#e2f8ea",
+   "nuit": "#00280e"
+  }
+ },
+ "chebakia": {
+  "fichier": "90a2d8ef5e.webp",
+  "auteur": "Arnaud 25",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:P%C3%A2tisserie_marocaine_013.JPG",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fea325",
+   "encre": "#321800",
+   "fort": "#b26f06",
+   "autre": "#891847",
+   "clair": "#feefe0",
+   "nuit": "#321800"
+  }
+ },
+ "couscous": {
+  "fichier": "ee285f4be1.webp",
+  "auteur": "Solima arizo",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Couscous_marocain_avec_des_legumes.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#483100",
+   "encre": "#fee8e9",
+   "fort": "#ad7c00",
+   "autre": "#f47983",
+   "clair": "#fbedd5",
+   "nuit": "#231500"
+  }
+ },
+ "egusi": {
+  "fichier": "020061e93a.webp",
+  "auteur": "Halima Waziri",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_Egusi_soup.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#c7c100",
+   "encre": "#252000",
+   "fort": "#898503",
+   "autre": "#842c00",
+   "clair": "#f4f4dd",
+   "nuit": "#252000"
+  }
+ },
+ "fufu": {
+  "fichier": "70d66dcdf6.webp",
+  "auteur": "daSupremo",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fufu_and_light_soup_in_asanka.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#ff9d84",
+   "encre": "#400503",
+   "fort": "#db441f",
+   "autre": "#7c2169",
+   "clair": "#feeeea",
+   "nuit": "#400503"
+  }
+ },
+ "ful": {
+  "fichier": "849856d4a2.webp",
+  "auteur": "Contrapunctus-1",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Foul_with_tahina_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-10-04).jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#d9b56d",
+   "encre": "#2d1b00",
+   "fort": "#a37805",
+   "autre": "#355903",
+   "clair": "#fcf1dc",
+   "nuit": "#2d1b00"
+  }
+ },
+ "gombo": {
+  "fichier": "cbc45c4aeb.webp",
+  "auteur": "Bukky658",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Okro_soup.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#bec16b",
+   "encre": "#242000",
+   "fort": "#868600",
+   "autre": "#753c00",
+   "clair": "#f2f4dd",
+   "nuit": "#242000"
+  }
+ },
+ "harira": {
+  "fichier": "33245c7df4.webp",
+  "auteur": "وهراني",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harira_oranaise.png",
+  "nappe": {
+   "sombre": true,
+   "fond": "#611900",
+   "encre": "#e7f4d8",
+   "fort": "#e34c03",
+   "autre": "#8ab544",
+   "clair": "#fdeae3",
+   "nuit": "#2e0c02"
+  }
+ },
+ "injera": {
+  "fichier": "34654889e6.webp",
+  "auteur": "Kurt Kaiser",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_food_Washington_DC.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#e1b263",
+   "encre": "#2e1a00",
+   "fort": "#a87500",
+   "autre": "#8d1b13",
+   "clair": "#fdf0dc",
+   "nuit": "#2e1a00"
+  }
+ },
+ "jollof": {
+  "fichier": "10c8f946ed.webp",
+  "auteur": "Edithobayaa1",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghanian_food.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#621610",
+   "encre": "#f9eed1",
+   "fort": "#ed372c",
+   "autre": "#c99e07",
+   "clair": "#fee9e6",
+   "nuit": "#2f0a07"
+  }
+ },
+ "kenkey": {
+  "fichier": "121495ac8c.webp",
+  "auteur": "DromoTetteh",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BALLS_OF_KENKEY.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#d3b86d",
+   "encre": "#2b1d00",
+   "fort": "#9c7c03",
+   "autre": "#8d1a1f",
+   "clair": "#f9f2dc",
+   "nuit": "#2b1d00"
+  }
+ },
+ "koshari": {
+  "fichier": "0066285a5d.webp",
+  "auteur": "Miwie",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Koshary,_small_plate.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#62160e",
+   "encre": "#feebd9",
+   "fort": "#e44735",
+   "autre": "#e48e27",
+   "clair": "#fee9e5",
+   "nuit": "#2f0b06"
+  }
+ },
+ "lablabi": {
+  "fichier": "70b7fc8210.webp",
+  "auteur": "Habib M'henni",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lablabi_de_Tunisie,_2019.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#ff999e",
+   "encre": "#3f0314",
+   "fort": "#ed0149",
+   "autre": "#5a4d02",
+   "clair": "#feeded",
+   "nuit": "#3f0314"
+  }
+ },
+ "mafe": {
+  "fichier": "5a724cbbe3.webp",
+  "auteur": "Malick 3P",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maf%C3%A9-boeuf-du-S%C3%A9n%C3%A9gal.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#62160f",
+   "encre": "#f9eed1",
+   "fort": "#df4e3f",
+   "autre": "#c99f07",
+   "clair": "#fee9e6",
+   "nuit": "#2f0b07"
+  }
+ },
+ "mandazi": {
+  "fichier": "bcc4b313c2.webp",
+  "auteur": "The original uploader was ChildofMidnight at English Wikipedia .",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#f6a900",
+   "encre": "#2f1a00",
+   "fort": "#aa7407",
+   "autre": "#3f3d9c",
+   "clair": "#fef0dc",
+   "nuit": "#2f1a00"
+  }
+ },
+ "matoke": {
+  "fichier": "183fe9e45e.webp",
+  "auteur": "B722N",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Katogo_of_matooke_and_French_beans_with_an_avocado.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#eeae07",
+   "encre": "#2e1b00",
+   "fort": "#a57700",
+   "autre": "#445501",
+   "clair": "#fcf0dc",
+   "nuit": "#2e1b00"
+  }
+ },
+ "merguez": {
+  "fichier": "42ddf9ff4e.webp",
+  "auteur": "Benutzer:Thogru",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Merguez_grilled.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#dca4dd",
+   "encre": "#310b39",
+   "fort": "#ad5cb0",
+   "autre": "#7a3700",
+   "clair": "#fdebfd",
+   "nuit": "#310b39"
+  }
+ },
+ "moinmoin": {
+  "fichier": "48a63af10c.webp",
+  "auteur": "Hajjare",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Northern_Nigeria_food_called_moi_moi_2.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fec9c1",
+   "encre": "#40040a",
+   "fort": "#ee101c",
+   "autre": "#554f00",
+   "clair": "#feeeeb",
+   "nuit": "#40040a"
+  }
+ },
+ "msemen": {
+  "fichier": "92984b2ce8.webp",
+  "auteur": "Tililen84",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Msemmen_(_r%C3%A9alis%C3%A9es_par_Hadni_S_).jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#e0dc8d",
+   "encre": "#251f00",
+   "fort": "#8b8407",
+   "autre": "#862a00",
+   "clair": "#f4f3dd",
+   "nuit": "#251f00"
+  }
+ },
+ "ndole": {
+  "fichier": "51e64e2a26.webp",
+  "auteur": "Coco lago",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A8_%C3%A0_la_viande,_morue_et_crevettes.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#ebdc33",
+   "encre": "#261f00",
+   "fort": "#8d830c",
+   "autre": "#882700",
+   "clair": "#f5f3dc",
+   "nuit": "#261f00"
+  }
+ },
+ "nyamachoma": {
+  "fichier": "5c75b57eca.webp",
+  "auteur": "Shyqo",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyama_Choma_(BBQ_the_Kenyan_way).jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#62141f",
+   "encre": "#feecd1",
+   "fort": "#de4b5c",
+   "autre": "#d89601",
+   "clair": "#fee9e9",
+   "nuit": "#2e0a0e"
+  }
+ },
+ "pastilla": {
+  "fichier": "643ab6b7ee.webp",
+  "auteur": "Miznate",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bastila_semma.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fece8f",
+   "encre": "#311900",
+   "fort": "#ad7203",
+   "autre": "#8d1c0d",
+   "clair": "#feefdc",
+   "nuit": "#311900"
+  }
+ },
+ "puffpuff": {
+  "fichier": "5b13ced2f2.webp",
+  "auteur": "Halima Waziri",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Milky_Puff-puff.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#5a2100",
+   "encre": "#f1f1d2",
+   "fort": "#d75b00",
+   "autre": "#b1aa13",
+   "clair": "#ffe9e0",
+   "nuit": "#2d0d00"
+  }
+ },
+ "sakasaka": {
+  "fichier": "8f41270ad9.webp",
+  "auteur": "Freddy kruguer",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Riz_de_saka_saka_plus_du_poulet_a_la_sauce.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#acc67e",
+   "encre": "#1c2300",
+   "fort": "#6d8e00",
+   "autre": "#8d1d05",
+   "clair": "#edf6e0",
+   "nuit": "#1c2300"
+  }
+ },
+ "suya": {
+  "fichier": "ba2a7f317d.webp",
+  "auteur": "Salihu Aliyu",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsire_a_pulet.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#621706",
+   "encre": "#ffebd2",
+   "fort": "#e24b29",
+   "autre": "#da9509",
+   "clair": "#fee9e4",
+   "nuit": "#2e0b05"
+  }
+ },
+ "tajine": {
+  "fichier": "e8dafc3140.webp",
+  "auteur": "Khammal92",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moroccan_tagine.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#d6ba00",
+   "encre": "#281e00",
+   "fort": "#93800b",
+   "autre": "#8c1e00",
+   "clair": "#f7f3dc",
+   "nuit": "#281e00"
+  }
+ },
+ "thieboudienne": {
+  "fichier": "c77fd06071.webp",
+  "auteur": "Kalamuh 045",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_plat_de_Thi%C3%A9bou_dieune_01.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#572500",
+   "encre": "#eff1d3",
+   "fort": "#ca6723",
+   "autre": "#aaac1e",
+   "clair": "#feeadf",
+   "nuit": "#2d0e00"
+  }
+ },
+ "ugali": {
+  "fichier": "886cc2b744.webp",
+  "auteur": "Roenashy",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sadza_and_roasted_fish_01.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#6bd0bb",
+   "encre": "#00261d",
+   "fort": "#019581",
+   "autre": "#4e5200",
+   "clair": "#def9f2",
+   "nuit": "#00261d"
+  }
+ },
+ "vetkoek": {
+  "fichier": "52187ff8cc.webp",
+  "auteur": "Attiem",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Magwinya(Fatcakes).JPG",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fda074",
+   "encre": "#3d0b00",
+   "fort": "#ce5704",
+   "autre": "#544f00",
+   "clair": "#fdeee8",
+   "nuit": "#3d0b00"
+  }
+ },
+ "waakye": {
+  "fichier": "ea415042ce.webp",
+  "auteur": "Aryee Vlogs",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghana%27s_Waakye.jpg",
+  "nappe": {
+   "sombre": false,
+   "fond": "#fe97b2",
+   "encre": "#3d041f",
+   "fort": "#df2b72",
+   "autre": "#005b4d",
+   "clair": "#fdedf0",
+   "nuit": "#3d041f"
+  }
+ },
+ "yassa": {
+  "fichier": "1cd1902fd9.webp",
+  "auteur": "Arnaud 25",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poulet_yassa_04.jpg",
+  "nappe": {
+   "sombre": true,
+   "fond": "#4a2f00",
+   "encre": "#fee8eb",
+   "fort": "#b37900",
+   "autre": "#f2798f",
+   "clair": "#fdecd5",
+   "nuit": "#251400"
+  }
+ }
+}
