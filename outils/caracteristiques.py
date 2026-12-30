@@ -16,7 +16,7 @@ from PIL import Image
 
 BRUT = Path(__file__).parent.parent / "brut"
 MODELES = [
-    "mobilenetv4_conv_medium.e500_r224_in12k",
+    "mobilenetv4_conv_medium.e500_r256_in1k",
     "efficientnet_b0.ra4_e3600_r224_in1k",
     "convnextv2_nano.fcmae_ft_in22k_in1k",
     "tiny_vit_5m_224.dist_in22k",
@@ -42,7 +42,8 @@ def main() -> None:
         except Exception as e:
             print("absent :", nom, e, flush=True)
             continue
-        tf = timm.data.create_transform(**timm.data.resolve_model_data_config(m), is_training=False)
+        config = timm.data.resolve_model_data_config(m) | {"input_size": (3, 224, 224), "crop_pct": 1.0}
+        tf = timm.data.create_transform(**config, is_training=False)
         v = []
         for i in range(0, len(noms), 32):
             v.append(m(torch.stack([tf(Image.open(BRUT / "photos" / n)) for n in noms[i : i + 32]])).numpy().astype("float16"))

@@ -8,7 +8,7 @@ RACINE = Path(__file__).parent.parent
 BRUT = RACINE / "brut"
 ECARTEES = Path(__file__).parent / "ecartees.csv"
 # En dessous, on ne peut ni apprendre le plat ni le tester honnêtement
-MINIMUM_PHOTOS, MINIMUM_AUTEURS = 14, 9
+MINIMUM_PHOTOS, MINIMUM_AUTEURS = 13, 8
 # Vingt vues du même plateau n'apprennent rien de plus que six
 PAR_AUTEUR = 6
 
