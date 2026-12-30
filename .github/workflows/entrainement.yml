@@ -2,30 +2,23 @@ name: Entraînement
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [lanla/entrainer.py, lanla/modele.py, lanla/partage.py, lanla/photos.py, lanla/ecartees.csv]
+    inputs:
+      base:
+        description: Réseau de départ (timm)
+        default: tiny_vit_21m_224.dist_in22k
+      epoques:
+        default: "16"
+      professeur:
+        description: Gros réseau à imiter (vide pour s'en passer)
+        default: vit_base_patch16_siglip_224.webli
 
 permissions:
   contents: write
-
-concurrency:
-  group: entrainement
-  cancel-in-progress: true
 
 jobs:
   entrainer:
     runs-on: ubuntu-latest
     timeout-minutes: 340
-    strategy:
-      fail-fast: false
-      matrix:
-        base:
-          - tiny_vit_11m_224.dist_in22k
-          - tiny_vit_21m_224.dist_in22k
-          - vit_small_patch14_dinov2.lvd142m
-          - vit_medium_patch32_clip_224.tinyclip_laion400m
-          - vit_base_patch16_siglip_224.webli
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -36,10 +29,10 @@ jobs:
       - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -e ".[modele]"
       - run: mkdir -p brut && cd brut && gh release download photos -p photos.zip && unzip -q photos.zip && rm photos.zip
-      - run: python -m lanla.entrainer ${{ matrix.base }} 14
+      - run: python -m lanla.entrainer "${{ inputs.base }}" "${{ inputs.epoques }}" "${{ inputs.professeur }}"
       - name: Garder le modèle et son rapport
         run: |
-          nom=$(echo "${{ matrix.base }}" | cut -d. -f1)
+          nom=$(echo "${{ inputs.base }}" | cut -d. -f1)${{ inputs.professeur && '-eleve' }}
           gh release view essais || gh release create essais --title "Modèles essayés" --notes "Un réseau par point de départ, avec ses notes sur les photos de réglage et de test." || true
           cd brut/modele && for f in *; do cp "$f" "/tmp/$nom-$f"; done
           gh release upload essais /tmp/$nom-* --clobber
