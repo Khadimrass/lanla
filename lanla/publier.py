@@ -15,10 +15,12 @@ import numpy as np
 from PIL import Image
 
 from lanla.partage import photographe
-from lanla.photos import BRUT, RACINE, retenues
+from lanla.photos import BRUT, RACINE, lire, retenues
 
 PUBLIC = RACINE / "frontend" / "public"
 PORTRAITS = Path(__file__).parent / "portraits.json"
+# Pour le jeu : des photos à laisser de côté (un visage, un plat à peine visible), et les plus belles, proposées en essai
+JEU = json.loads((Path(__file__).parent / "jeu.json").read_text(encoding="utf-8"))
 PAR_PLAT = 4
 
 
@@ -78,6 +80,7 @@ def main() -> None:
     p = douxmax(n, t)
     seuil = choisir_seuil(p[~test], y[~test], classes.index("autre"))
     lignes = {x["fichier"]: x for x in retenues()}
+    toutes = {x["fichier"]: x for x in lire(BRUT / "photos.csv")}
     connues = [x for x in lignes.values() if x["plat"] in classes and x["plat"] != "autre"]
     mesures = mesurer(p[test], y[test], classes, seuil)
     for c, m in mesures["plats"].items():
@@ -109,18 +112,28 @@ def main() -> None:
     jeu, vus = [], Counter()
     for x in rapport["photos"]:
         cle = (x["plat"], photographe(lignes[x["fichier"]])) if x["fichier"] in lignes else None
-        if x["tas"] == "test" and x["plat"] != "autre" and cle and not vus[cle] and vus[x["plat"]] < PAR_PLAT:
+        if (
+            x["tas"] == "test"
+            and x["plat"] != "autre"
+            and x["fichier"] not in JEU["sans"]
+            and cle
+            and not vus[cle]
+            and vus[x["plat"]] < PAR_PLAT
+        ):
             vus[cle] += 1
             vus[x["plat"]] += 1
-            jeu.append({"fichier": poser(x["fichier"], "jeu", 500), "plat": x["plat"], **credit(lignes[x["fichier"]])})
+            jeu.append(
+                {"fichier": poser(x["fichier"], "jeu", 500), "plat": x["plat"], **credit(lignes[x["fichier"]])}
+                | ({"essai": True} if x["fichier"] in JEU["essais"] else {})
+            )
     (PUBLIC / "jeu" / "photos.json").write_text(json.dumps(jeu, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     choisis = json.loads(PORTRAITS.read_text(encoding="utf-8")) if PORTRAITS.exists() else {}
     shutil.rmtree(PUBLIC / "plats", ignore_errors=True)
     portraits = {}
     for c in classes[:-1]:
-        f = choisis.get(c) or next(x["fichier"] for x in connues if x["plat"] == c)
-        portraits[c] = {"fichier": poser(f, "plats", 500), **credit(lignes[f])}
+        f = choisis.get(c) or next(x["fichier"] for x in toutes.values() if x["plat"] == c)
+        portraits[c] = {"fichier": poser(f, "plats", 500), **credit(toutes[f])}
     (PUBLIC / "plats" / "photos.json").write_text(json.dumps(portraits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     m = infos["mesures"]
     print(
