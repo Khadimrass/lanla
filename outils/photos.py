@@ -23,6 +23,8 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 from lanla.partage import photographe
+from lanla.photos import ECARTEES
+from lanla.photos import lire as lire_csv
 from lanla.sources import AUTRES, HORS_SUJET, PLATS
 
 BRUT = Path(__file__).parent.parent / "brut"
@@ -131,10 +133,10 @@ def main() -> None:
     choix = sys.argv[1:]
     lignes: list[dict] = []
     if (BRUT / "photos.csv").exists():
-        with open(BRUT / "photos.csv", encoding="utf-8", newline="") as f:
-            lignes = list(csv.DictReader(f))
+        lignes = lire_csv(BRUT / "photos.csv")
     vues = {x["empreinte"] for x in lignes}
-    connues = {x["titre"] for x in lignes}
+    # Les photos écartées au tri ne reviennent pas
+    connues = {x["titre"] for x in lignes} | {x["titre"] for x in (lire_csv(ECARTEES) if ECARTEES.exists() else [])}
     for plat, (categories, recherche) in PLATS.items():
         if choix and plat not in choix:
             continue

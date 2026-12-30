@@ -1,0 +1,35 @@
+name: Comparer
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [outils/caracteristiques.py, outils/comparer.py, outils/nettoyer.py, lanla/ecartees.csv]
+
+permissions:
+  contents: write
+
+concurrency: comparer
+
+jobs:
+  comparer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e . timm scikit-learn
+      - run: mkdir -p brut && cd brut && gh release download photos -p photos.zip && unzip -q photos.zip && rm photos.zip
+      - run: python outils/nettoyer.py
+      - name: Ne publier que les photos triées
+        run: |
+          cd brut && zip -qr0 photos.zip photos photos.csv && cd ..
+          gh release upload photos brut/photos.zip brut/photos.csv --clobber
+      - run: python outils/caracteristiques.py
+      - run: python outils/comparer.py
+      - run: gh release upload photos brut/vecteurs-*.npz --clobber

@@ -71,7 +71,6 @@ PLATS: dict[str, tuple[list[str], str]] = {
     "asida": (["Asida (food)"], "intitle:asida food OR عصيدة OR aseeda"),
     "cachupa": (["Cachupa"], "intitle:cachupa"),
     "gombo": (["Okra soup"], "okra soup Nigeria OR okro soup OR ogbono soup OR sauce gombo OR ewedu soup"),
-    "doro": (["Doro wat"], "doro wat OR doro wot OR ዶሮ ወጥ"),
     "moambe": (["Moambe", "Moambe chicken"], "intitle:moambe OR poulet moambe OR moamba de galinha"),
 }
 

@@ -1,10 +1,7 @@
 name: Photos
 
-on:
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [outils/photos.py, outils/caracteristiques.py, lanla/sources.py]
+# À lancer à la main : chaque nouvelle photo doit être regardée avant de servir (voir lanla/ecartees.csv)
+on: workflow_dispatch
 
 permissions:
   contents: write
@@ -20,22 +17,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install -e . timm
+      - run: pip install -e .
       - name: Reprendre les photos déjà téléchargées
         env:
           GH_TOKEN: ${{ github.token }}
         run: mkdir -p brut && cd brut && (gh release download photos -p photos.zip && unzip -q photos.zip && rm photos.zip || true)
       - run: python outils/photos.py
-      - name: Publier les photos, avec leurs auteurs et leurs licences
+      # Les nouvelles photos n'ont pas encore été regardées : elles restent dans un brouillon, invisible du public
+      - name: Garder les nouvelles pour le tri
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cd brut && zip -qr0 photos.zip photos photos.csv && cd ..
-          gh release view photos || gh release create photos --title "Photos des plats" --notes "Photos de Wikimedia Commons, réduites à 500 pixels. L'auteur, la licence et la page d'origine de chacune sont dans photos.csv."
-          gh release upload photos brut/photos.zip brut/photos.csv --clobber
-      - run: python outils/caracteristiques.py
-      - name: Publier ce que les modèles en voient
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload photos brut/vecteurs-*.npz --clobber
+          cd brut && zip -qr0 a-trier.zip photos photos.csv && cd ..
+          gh release view a-trier || gh release create a-trier --draft --title "Photos à trier" --notes "Brouillon."
+          gh release upload a-trier brut/a-trier.zip --clobber
