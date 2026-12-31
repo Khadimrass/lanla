@@ -1,11 +1,13 @@
 /// <reference lib="webworker" />
 import * as ort from "onnxruntime-web/wasm";
+import fil from "onnxruntime-web/ort-wasm-simd-threaded.mjs?url";
 import moteur from "onnxruntime-web/ort-wasm-simd-threaded.wasm?url";
 import { carre, type Infos, lire, tenseur } from "./lecture";
 
 /** Le modèle calcule dans un fil à part : la page continue de bouger pendant qu'il réfléchit. */
 declare const self: DedicatedWorkerGlobalScope;
-ort.env.wasm.wasmPaths = { wasm: moteur };
+// Les fils de calcul ont leur propre fichier. Sans lui, chacun relancerait cet ouvrier en entier, et tout resterait bloqué
+ort.env.wasm.wasmPaths = { mjs: new URL(fil, self.location.origin).href, wasm: moteur };
 // Plusieurs cœurs, si le serveur envoie les en-têtes qui l'autorisent
 ort.env.wasm.numThreads = self.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
 
