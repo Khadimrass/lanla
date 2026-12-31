@@ -1,5 +1,7 @@
 # Lanla, c'est quoi ce plat ?
 
+**Essayer le site : https://lanla.onrender.com**
+
 [English](README.en.md)
 
 Prends un plat africain en photo : Lanla te dit son nom, d'où il vient, et te montre où il a regardé. « Lan la ? » veut dire « c'est quoi ? » en wolof.

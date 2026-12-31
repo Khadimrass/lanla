@@ -1,5 +1,7 @@
 # Lanla, what is this dish?
 
+**Try it: https://lanla.onrender.com/?lang=en**
+
 [Français](README.md)
 
 Take a photo of an African dish: Lanla tells you its name, where it comes from, and shows you where it looked. “Lan la?” means “what is it?” in Wolof.
