@@ -36,3 +36,9 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      # Le vrai modèle, dans un vrai navigateur, avec les en-têtes du site en ligne
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: |
+          npx vite preview --port 8508 &
+          sleep 3
+          python ../outils/essayer_site.py http://localhost:8508
