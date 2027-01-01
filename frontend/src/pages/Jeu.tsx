@@ -73,7 +73,7 @@ export function Jeu() {
   titrer(t("Toi ou la machine | Lanla", "You or the machine | Lanla"), t("Dix photos que le modèle n’a jamais vues : devine le plat avant lui.", "Ten photos the model has never seen: guess the dish before it does."));
 
   const score = (
-    <div className="pied score">
+    <section className="pied score" aria-label={t("Le score", "The score")}>
       <div>
         {t("Toi", "You")}
         <strong>{toi}</strong>
@@ -83,7 +83,7 @@ export function Jeu() {
         <strong>{machine}</strong>
       </div>
       {!fini && <span>{t(`Photo ${tour + 1} sur ${partie.length}`, `Photo ${tour + 1} of ${partie.length}`)}</span>}
-    </div>
+    </section>
   );
 
   if (fini)

@@ -127,7 +127,7 @@ it("existe en anglais", async () => {
   changerLangue("en");
   ouvrir("/jeu");
   expect(titre()).toBe("You or the machine?");
-  await userEvent.click(within(screen.getByRole("group", { name: "Language" })).getByRole("button", { name: "Français" }));
+  await userEvent.click(within(screen.getByRole("group", { name: "Language" })).getByRole("button", { name: "FR, français" }));
   expect(titre()).toBe("Toi ou la machine ?");
 });
 

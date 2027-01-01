@@ -8,7 +8,7 @@ function Langues() {
   return (
     <div className="langues" role="group" aria-label={t("Langue", "Language")}>
       {(["fr", "en"] as const).map((l) => (
-        <button key={l} type="button" lang={l} aria-label={l === "fr" ? "Français" : "English"} aria-pressed={langue() === l} onClick={() => changerLangue(l)}>
+        <button key={l} type="button" lang={l} aria-label={l === "fr" ? "FR, français" : "EN, English"} aria-pressed={langue() === l} onClick={() => changerLangue(l)}>
           {l.toUpperCase()}
         </button>
       ))}
@@ -62,12 +62,12 @@ export function Cadre({ children }: { children: ReactNode }) {
         {t("Aller au contenu", "Skip to content")}
       </a>
       {table && (
-        <div className="table">
+        <section className="table" aria-label={t("L’assiette", "The plate")}>
           <div className={t0.tourne ? "nappe tourne" : "nappe"} aria-hidden="true">
             <svg key={`${graine}${nappe.fond}`} viewBox="-1000 -1000 2000 2000" dangerouslySetInnerHTML={dessin} />
           </div>
           <Assiette table={t0} />
-        </div>
+        </section>
       )}
       <header className="entete">
         <Link to="/" className="marque">

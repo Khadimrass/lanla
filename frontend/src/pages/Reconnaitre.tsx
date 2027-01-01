@@ -207,14 +207,14 @@ export function Reconnaitre() {
           </div>
         )}
       </main>
-      <div className="pied essais">
+      <section className="pied essais" aria-label={t("Photos d’essai", "Sample photos")}>
         <span>{t("Pas de photo ? Essaie avec", "No photo? Try one of these")}</span>
         {ESSAIS.map((p, i) => (
           <button key={p.fichier} type="button" className="petite" aria-label={t(`Photo d’essai ${i + 1}`, `Sample photo ${i + 1}`)} aria-pressed={photo === `/jeu/${p.fichier}`} onClick={() => poser(`/jeu/${p.fichier}`)}>
             <img src={`/jeu/${p.fichier}`} alt="" width="72" height="72" />
           </button>
         ))}
-      </div>
+      </section>
     </div>
   );
 }
