@@ -181,8 +181,8 @@ h2 { font: 400 29px/1.2 var(--titre); }
   .colonne > .petit { font-size: 16px; }
   .boutons { margin-top: 18px; }
   .pied { width: 100%; max-width: 620px; margin: 0 auto; padding: 8px 21px 21px; }
-  .essais { justify-content: space-between; }
-  .essais span { width: 96px; font-size: 16px; }
+  .essais { flex-wrap: wrap; justify-content: center; gap: 13px 16px; }
+  .essais span { width: 100%; font-size: 16px; text-align: center; }
   .petite { width: 58px; height: 58px; }
   .choix { gap: 8px; margin-top: 16px; font-size: 18px; }
   .choix button { min-height: 58px; }
