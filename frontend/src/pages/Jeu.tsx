@@ -32,8 +32,9 @@ export function Jeu() {
   const partie = useMemo(() => tirer(graine), [graine]);
   const [tour, avancer] = useState(0);
   const [reponses, repondre] = useState<string[]>([]);
-  const [avis, noter] = useState<Record<number, Regard>>({});
-  const [couleurs, teindre] = useState<Record<number, Nappe>>({});
+  // Rangés par photo : une réponse qui arrive après « Photo suivante » compte quand même, et au bon endroit
+  const [avis, noter] = useState<Record<string, Regard>>({});
+  const [couleurs, teindre] = useState<Record<string, Nappe>>({});
   const fini = tour >= partie.length;
   const { photo, choix } = partie[Math.min(tour, partie.length - 1)];
   const url = `/jeu/${photo.fichier}`;
@@ -41,24 +42,22 @@ export function Jeu() {
   useEffect(preparerModele, []);
   useEffect(() => {
     if (fini) return;
-    let ici = true;
     // Le modèle répond pour de vrai, en même temps que toi, et garde sa réponse pour lui
     lirePhoto(url)
       .then((image) => {
-        if (ici) teindre((c) => ({ ...c, [tour]: couleursDe(image) }));
+        // Avant de donner la photo au modèle : après, la page ne peut plus la lire
+        const nappe = couleursDe(image);
+        teindre((c) => ({ ...c, [photo.fichier]: nappe }));
         return regarder(image);
       })
-      .then((r) => ici && noter((a) => ({ ...a, [tour]: r })))
+      .then((r) => noter((a) => ({ ...a, [photo.fichier]: r })))
       .catch(() => {});
-    return () => {
-      ici = false;
-    };
-  }, [url, tour, fini]);
+  }, [url, photo.fichier, fini]);
 
   const mienne = reponses[tour];
   /** Sa réponse parmi les quatre seulement : les mêmes règles que pour toi. */
   const sienne = (i: number) => {
-    const quatre = avis[i]?.rang.filter((r) => partie[i].choix.includes(r.id));
+    const quatre = avis[partie[i]?.photo.fichier]?.rang.filter((r) => partie[i].choix.includes(r.id));
     return quatre && { id: quatre[0].id, proba: quatre[0].proba / quatre.reduce((s, r) => s + r.proba, 0) };
   };
   const elle = sienne(tour);
@@ -66,7 +65,7 @@ export function Jeu() {
   const toi = joues.filter((i) => reponses[i] === partie[i].photo.plat).length;
   const machine = joues.filter((i) => sienne(i)?.id === partie[i].photo.plat).length;
 
-  const nappe = couleurs[tour] ?? couleurs[tour - 1] ?? INDIGO;
+  const nappe = couleurs[photo.fichier] ?? couleurs[partie[tour - 1]?.photo.fichier] ?? INDIGO;
   const devine = mienne ? nomPlat(photo.plat) : t("Le plat à deviner", "The dish to guess");
   const table = useMemo<Table>(() => ({ nappe, graine: graineDe(photo.fichier), photo: url, alt: devine }), [nappe, photo.fichier, url, devine]);
   useTable(table);
@@ -100,8 +99,6 @@ export function Jeu() {
               className="plein"
               onClick={() => {
                 repondre([]);
-                noter({});
-                teindre({});
                 avancer(0);
                 regrainer(graine + 1);
               }}

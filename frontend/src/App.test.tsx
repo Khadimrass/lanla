@@ -11,8 +11,9 @@ import { tirer } from "./pages/Jeu";
 const regarder = vi.hoisted(() => vi.fn());
 const reseau = vi.hoisted(() => ({ coupe: false }));
 vi.mock("./lib/modele", () => ({
-  regarder: async (x: unknown) => {
+  regarder: async (x: { donnee?: boolean }) => {
     if (reseau.coupe) throw new Error("réseau");
+    x.donnee = true; // comme le navigateur : la photo part avec le modèle, la page ne peut plus la lire
     return regarder(x);
   },
   preparerModele: () => {}, useModele: () => ({ part: 1, pret: true, erreur: false }),
@@ -22,7 +23,10 @@ vi.mock("./lib/photo", async () => ({
     if (typeof s !== "string" && s.type === "image/heic") throw new Error("illisible");
     return {};
   },
-  couleursDe: () => PALETTE,
+  couleursDe: (x: { donnee?: boolean }) => {
+    if (x.donnee) throw new Error("The image source is detached");
+    return PALETTE;
+  },
 }));
 const PALETTE = { sombre: false, fond: "#ffa23e", encre: "#341600", fort: "#b86b00", autre: "#075c19", clair: "#ffefe0", nuit: "#341600" };
 const reponse = (...rang: [string, number][]) => ({ rang: rang.map(([id, proba]) => ({ id, proba })), carte: [1, 0, 0, 0], cote: 2, ms: 80 });
@@ -107,6 +111,21 @@ it("joue une partie entière contre la machine", async () => {
   }
   expect(titre()).toBe("Tu as gagné !");
   expect(screen.getByText("Tu as trouvé 10 plats sur 10, et la machine 1.")).toBeInTheDocument();
+});
+
+it("compte la réponse de la machine même si on passe vite à la photo suivante", async () => {
+  vi.spyOn(Math, "random").mockReturnValue(0.5);
+  const [{ photo }, suivante] = tirer(5e8);
+  let repondre: (r: ReturnType<typeof reponse>) => void = () => {};
+  regarder.mockImplementationOnce(() => new Promise((oui) => (repondre = oui))).mockResolvedValue(reponse(["autre", 1]));
+  ouvrir("/jeu");
+  await waitFor(() => expect(regarder).toHaveBeenCalledTimes(1));
+  await userEvent.click(screen.getByRole("button", { name: nomPlat(photo.plat) }));
+  expect(screen.getByText(/réfléchit encore/)).toBeInTheDocument();
+  await userEvent.click(screen.getByRole("button", { name: "Photo suivante" }));
+  repondre(reponse([photo.plat, 0.9]));
+  await waitFor(() => expect(screen.getByRole("region", { name: "Le score" })).toHaveTextContent("La machine1"));
+  expect(screen.getByRole("button", { name: nomPlat(suivante.photo.plat) })).toBeEnabled();
 });
 
 it("montre tous les plats, rangés par région, et la fiche de chacun", async () => {
