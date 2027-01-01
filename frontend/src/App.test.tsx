@@ -117,7 +117,7 @@ it("compte la réponse de la machine même si on passe vite à la photo suivante
   vi.spyOn(Math, "random").mockReturnValue(0.5);
   const [{ photo }, suivante] = tirer(5e8);
   let repondre: (r: ReturnType<typeof reponse>) => void = () => {};
-  regarder.mockImplementationOnce(() => new Promise((oui) => (repondre = oui))).mockResolvedValue(reponse(["autre", 1]));
+  regarder.mockImplementationOnce(() => new Promise((oui) => (repondre = oui))).mockResolvedValue(reponse([suivante.photo.plat, 1]));
   ouvrir("/jeu");
   await waitFor(() => expect(regarder).toHaveBeenCalledTimes(1));
   await userEvent.click(screen.getByRole("button", { name: nomPlat(photo.plat) }));
